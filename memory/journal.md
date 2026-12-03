@@ -234,3 +234,13 @@ department of TotalEnergies. Long-term course, 15 minutes of handwriting per day
 - Story: Robin proposes a Dated Brent swap instead of futures; Chris "I just want the price locked".
 - Planted for later: basis risk Dated Brent vs futures (L33), cleared swaps (M7), averaging period links to L26 pricing period.
 - Words to copy: 207.
+
+## Lesson 26 · 2026-12-03 · Pricing periods: the average around the bill of lading
+- Module: M3 · Instruments
+- Taught: price formula vs final price; pricing period (5 quoted days around B/L, typically 2-1-2, only published days count); bill of lading (loaded volume and date); NS-01 final price: quotes 79.0/78.5/78.0/77.5/77.0, average 78.00 + 0.50 = 78.50 USD/bbl × 612,000 bbl = 48,042,000 USD (illustrative); priced vs unpriced volume (each day fixes one fifth); swap averaging period must match the cargo pricing period.
+- Links made: (→ L22) price formula clause and 612,000 bbl, (→ L8) benchmark ± differential (older lesson brought back), (→ L25) swap averaging.
+- Story: the Aframax has loaded NS-01; Lee brings the bill of lading; Sam: "we agreed the formula, not the price".
+- Facts used (read_more only): pricing periods vary (around B/L, after B/L, month average, around NOR); days without publication typically skipped; B/L is also a document of title.
+- Planted for later: pricing exposure in the position report (M5/M6), mismatch between hedge and pricing period as a form of basis risk (L33), invoice from the final price (M4), B/L as document of title for letters of credit (M7).
+- Words to copy: 216.
+- Learner feedback seen: L1 to L3, L5 to L10, L12, L14 to L23 right/right; L4, L11, L13 written without feedback. W = 23, target = 26, N = 25, so only L26 prepared. No questions in the Sheet.

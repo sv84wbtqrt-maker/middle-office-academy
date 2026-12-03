@@ -1,0 +1,65 @@
+{
+  "number": 26,
+  "date": "2026-12-03",
+  "module": "M3 · Instruments",
+  "title": "Pricing periods: the average around the bill of lading",
+  "minutes": 12,
+  "story": "Friday. The Aframax has finished loading Cargo NS-01. Lee puts the **bill of lading** on your desk: *\"612,000 barrels, dated yesterday. Now the price can start.\"* You are surprised: the deal was done weeks ago. Sam laughs: *\"We agreed the formula, not the price. The price is fixed only when the pricing days are published. Until then, part of the cargo is still floating.\"*",
+  "objective": "I can explain a pricing period around the bill of lading, calculate an average price, and follow priced and unpriced volume.",
+  "write": [
+    {
+      "heading": "1. Formula, then price",
+      "body": "A physical contract gives a **price formula** (→ L22): benchmark average + differential (→ L8). The **pricing period** says which days are averaged. Example: **5 quoted days around the bill of lading (B/L)**, the document that records the loaded volume and date. Typically: 2 days before, the B/L day, 2 days after. Only days with a published price count."
+    },
+    {
+      "heading": "2. NS-01 final price",
+      "body": "Example Dated Brent quotes: 79.0, 78.5, 78.0, 77.5, 77.0.\nAverage = 390 / 5 = **78.00 USD/bbl**.\nPrice = 78.00 + 0.50 = **78.50 USD/bbl**.\nValue = 78.50 × 612,000 bbl = **48,042,000 USD**."
+    },
+    {
+      "heading": "3. Priced and unpriced volume",
+      "body": "Each published day fixes one fifth of the volume. After 2 days, 40% is **priced** and 60% is still **unpriced** (exposed to the market). Middle office tracks this every day in the position report."
+    },
+    {
+      "heading": "4. Match the hedge",
+      "body": "A swap hedge averages over its own period (→ L25). If the swap days differ from the cargo pricing days, the hedge is not perfect. Check that both periods match."
+    }
+  ],
+  "check": [
+    {
+      "q": "What is a pricing period?",
+      "a": "The days whose published benchmark prices are averaged to fix the final price of a cargo, for example 5 quoted days around the bill of lading date."
+    },
+    {
+      "q": "Quotes 79.0, 78.5, 78.0, 77.5, 77.0, differential +0.50, 612,000 bbl. Final price and value?",
+      "a": "Average 78.00 + 0.50 = 78.50 USD/bbl; 78.50 × 612,000 = 48,042,000 USD (illustrative)."
+    },
+    {
+      "q": "Three of five pricing days are published. How much of the volume is still unpriced?",
+      "a": "Two fifths, 40% of the volume (244,800 bbl of 612,000)."
+    }
+  ],
+  "read_more": "In physical crude and products contracts, pricing periods vary a lot: an average around the bill of lading date (for example 2 days before, the B/L day and 2 days after, often written 2-1-2), several days after B/L, a full calendar month, or days around the notice of readiness at the discharge port. The contract also says what happens when no price is published on a day (weekends, UK holidays for Platts Dated Brent): typically that day is skipped. The bill of lading is the shipping document signed when the cargo is loaded; it gives the loaded quantity and date and is also a document of title. All prices, the 0.50 differential and the 612,000 bbl are illustrative, part of the fictional story.",
+  "next": "Next lesson (L27): futures or swaps: why Chris uses one, Robin prefers the other, and how middle office sees the difference.",
+  "concepts": [
+    "pricing period",
+    "bill of lading",
+    "averaging around b/l",
+    "priced and unpriced volume"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {
+      "lesson": 22,
+      "why": "price formula clause and loaded volume 612,000 bbl"
+    },
+    {
+      "lesson": 8,
+      "why": "benchmark plus differential"
+    },
+    {
+      "lesson": 25,
+      "why": "swap averaging period must match the cargo pricing period"
+    }
+  ]
+}

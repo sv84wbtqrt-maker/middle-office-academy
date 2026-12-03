@@ -573,7 +573,28 @@
     9
    ],
    "words": 208
+  },
+  {
+   "number": 26,
+   "date": "2026-12-03",
+   "module": "M3 · Instruments",
+   "title": "Pricing periods: the average around the bill of lading",
+   "minutes": 12,
+   "review": false,
+   "concepts": [
+    "pricing period",
+    "bill of lading",
+    "averaging around b/l",
+    "priced and unpriced volume"
+   ],
+   "request_ids": [],
+   "links": [
+    22,
+    8,
+    25
+   ],
+   "words": 216
   }
  ],
- "latest": 25
+ "latest": 26
 }
