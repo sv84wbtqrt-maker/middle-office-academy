@@ -244,3 +244,30 @@ department of TotalEnergies. Long-term course, 15 minutes of handwriting per day
 - Planted for later: pricing exposure in the position report (M5/M6), mismatch between hedge and pricing period as a form of basis risk (L33), invoice from the final price (M4), B/L as document of title for letters of credit (M7).
 - Words to copy: 216.
 - Learner feedback seen: L1 to L3, L5 to L10, L12, L14 to L23 right/right; L4, L11, L13 written without feedback. W = 23, target = 26, N = 25, so only L26 prepared. No questions in the Sheet.
+
+## Lesson 27 · 2026-12-04 · Futures or swaps: when traders use which
+- Module: M3 · Instruments
+- Taught: comparison table futures vs swap (where, size, price, cash); futures liquid and cleared but daily cash and not Dated Brent (basis risk announced for L33); swap same index and days as the cargo but counterparty credit risk if uncleared; MO checks: clearing statement for futures, confirmation and credit limit for swaps, both valued on the forward curve.
+- Links made: (→ L24) futures, (→ L25) swap, (→ L18) OTC/clearing, (→ L26) pricing period, (→ L13) forward curve (older lesson brought back).
+- Story: Friday afternoon, Chris (futures) vs Robin (swap) at the coffee machine; Sam asks you to compare.
+- Facts used (read_more only): desks use both; OTC swaps can be cleared (module 7).
+- Planted for later: basis risk (L33), cleared swaps and credit limits (M7).
+- Words to copy: 232.
+
+## Lesson 28 · 2026-12-04 · Review: your fourth week, the full life of Cargo NS-01
+- Module: M3 · Instruments (review, no new concept)
+- Taught: recap L22-L27 in six lines; mini case NS-01: 612,000 bbl loaded FOB, final price 78.50, value 48,042,000 USD, hedge 600 lots = 600,000 bbl, gap 12,000 bbl not hedged (illustrative); evening questions (volume vs B/L, who has the risk, hedge volume/index/days).
+- Links made: (→ L22) to (→ L27).
+- Story: Friday evening week four, Sam puts contract, B/L and clearing statement side by side and hides a gap.
+- Planted for later: open position limits (M6), hedge adjustment after loading.
+- Words to copy: 219.
+
+## Lesson 29 · 2026-12-04 · Options 1: calls, puts, premium and payoff
+- Module: M3 · Instruments
+- Taught: option (right not obligation), strike, expiry, premium, buyer/writer, call vs put, payoff formulas, profit = payoff - premium, buyer max loss = premium; Chris's put example: strike 75, premium 2, 100,000 bbl, price 70 = +300,000 USD, price 80 = -200,000 USD (illustrative); payoff diagram to draw; MO check of option fields.
+- Links made: (→ L5) options as paper trade (older lesson), (→ L25) swap locks both ways, (→ L27) direction check.
+- Story: Monday week five, Chris wants protection on a new cargo next month without giving up the upside; Robin: "insurance has a price". New story object: Chris's put (not yet traded).
+- Facts used (read_more only): options on ICE Brent futures exist; many OTC oil options are average-price (Asian) options (L32).
+- Planted for later: intrinsic/time value and volatility (L30), Greeks (L31), Asian options (L32), option P&L (M5 lesson 54).
+- Words to copy: 224.
+- Learner feedback seen: L1 to L3, L5 to L10, L12, L14 to L26 right/right; L4, L11, L13 written without feedback. W = 26, target = 29, N = 26, so L27, L28 and L29 prepared. No questions in the Sheet.

@@ -1,0 +1,58 @@
+{
+  "number": 27,
+  "date": "2026-12-04",
+  "module": "M3 · Instruments",
+  "title": "Futures or swaps: when traders use which",
+  "minutes": 12,
+  "story": "Friday afternoon, the bill of lading is still on your desk. Chris and Robin are at the coffee machine, again talking about the NS-01 hedge. Chris: *\"Futures. I can sell them in one second and buy them back in one second.\"* Robin: *\"A swap. Same index as the cargo, same days, no daily cash.\"* Sam turns to you: *\"Both are right. Tell me what each one costs us, and what you must check for each.\"*",
+  "objective": "I can compare futures and swaps as hedges and say what middle office checks for each one.",
+  "write": [
+    {
+      "heading": "1. Same goal, two tools",
+      "body": "| | Futures (→ L24) | Swap (→ L25) |\n|---|---|---|\n| Where | exchange, cleared | OTC, tailored (→ L18) |\n| Size | standard lots | any volume |\n| Price | futures settlement price | average of a PRA price |\n| Cash | variation margin every day | one payment after the period |"
+    },
+    {
+      "heading": "2. Why a trader likes futures",
+      "body": "Futures are **liquid**: easy to enter and exit fast, with a public price. No counterparty credit risk, thanks to the clearing house. But there are daily cash calls, and the futures price is not Dated Brent: the hedge is not perfect (we will see **basis risk** in L33)."
+    },
+    {
+      "heading": "3. Why risk likes a swap here",
+      "body": "A Dated Brent swap uses the **same index** as the cargo, and its averaging days can match the pricing period (→ L26). No daily margin if it is not cleared. But we take **credit risk** on the counterparty: if it fails, the hedge disappears."
+    },
+    {
+      "heading": "4. Middle office check",
+      "body": "- Futures: reconcile the clearing statement every day.\n- Swap: check the confirmation (direction, index, period, volume) and the credit limit of the counterparty.\n- Both: value them every evening with the forward curve (→ L13)."
+    }
+  ],
+  "check": [
+    {
+      "q": "Give two advantages of futures as a hedge.",
+      "a": "They are liquid (easy to enter and exit, public price) and cleared, so there is no counterparty credit risk."
+    },
+    {
+      "q": "Why can a Dated Brent swap hedge NS-01 better than Brent futures?",
+      "a": "It uses the same index as the cargo price (Dated Brent) and its averaging days can match the cargo pricing period."
+    },
+    {
+      "q": "What new risk does an uncleared swap bring, and what does middle office check for it?",
+      "a": "Counterparty credit risk: if the counterparty fails, the hedge is lost. Middle office checks the counterparty credit limit."
+    }
+  ],
+  "read_more": "In practice energy desks typically use both. Futures (for example ICE Brent, 1,000 bbl per lot) are used for fast, liquid hedging and for adjusting a position during the day. Swaps are used to match the exact index and averaging period of a physical deal, for example Dated Brent or a refined product quote from Platts or Argus. Many OTC swaps can also be cleared through an exchange clearing house: then they are paid with margin like futures and the counterparty risk moves to the clearing house (module 7). The choice depends on liquidity, cost, credit limits and how closely the hedge must follow the cargo price. Northbridge and its traders are fictional.",
+  "next": "Next lesson (L28): review of the week: from the NS-01 contract to its hedge, one full picture of the cargo.",
+  "concepts": [
+    "futures vs swaps",
+    "liquidity",
+    "counterparty credit risk on swaps",
+    "choice of hedge instrument"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {"lesson": 24, "why": "futures, margin and daily settlement"},
+    {"lesson": 25, "why": "swap, fixed against floating"},
+    {"lesson": 18, "why": "OTC vs exchange and clearing"},
+    {"lesson": 26, "why": "swap days can match the cargo pricing period"},
+    {"lesson": 13, "why": "evening valuation with the forward curve"}
+  ]
+}

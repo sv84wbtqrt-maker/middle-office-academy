@@ -594,7 +594,76 @@
     25
    ],
    "words": 216
+  },
+  {
+   "number": 27,
+   "date": "2026-12-04",
+   "module": "M3 · Instruments",
+   "title": "Futures or swaps: when traders use which",
+   "minutes": 12,
+   "review": false,
+   "concepts": [
+    "futures vs swaps",
+    "liquidity",
+    "counterparty credit risk on swaps",
+    "choice of hedge instrument"
+   ],
+   "request_ids": [],
+   "links": [
+    24,
+    25,
+    18,
+    26,
+    13
+   ],
+   "words": 232
+  },
+  {
+   "number": 28,
+   "date": "2026-12-04",
+   "module": "M3 · Instruments",
+   "title": "Review: your fourth week, the full life of Cargo NS-01",
+   "minutes": 11,
+   "review": true,
+   "concepts": [
+    "review m3 week 4",
+    "hedge volume gap"
+   ],
+   "request_ids": [],
+   "links": [
+    22,
+    23,
+    24,
+    25,
+    26,
+    27
+   ],
+   "words": 219
+  },
+  {
+   "number": 29,
+   "date": "2026-12-04",
+   "module": "M3 · Instruments",
+   "title": "Options 1: calls, puts, premium and payoff",
+   "minutes": 12,
+   "review": false,
+   "concepts": [
+    "option",
+    "call",
+    "put",
+    "strike",
+    "premium",
+    "expiry",
+    "option payoff"
+   ],
+   "request_ids": [],
+   "links": [
+    5,
+    25,
+    27
+   ],
+   "words": 224
   }
  ],
- "latest": 26
+ "latest": 29
 }

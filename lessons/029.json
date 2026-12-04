@@ -1,0 +1,59 @@
+{
+  "number": 29,
+  "date": "2026-12-04",
+  "module": "M3 · Instruments",
+  "title": "Options 1: calls, puts, premium and payoff",
+  "minutes": 12,
+  "story": "Monday, week five. Chris has a new cargo in mind for next month, but is not sure prices will fall. *\"A swap locks my price, up and down. If prices go up, I give all the gain back. I want insurance: protection if prices fall, but keep the gain if they rise.\"* Robin smiles: *\"Then you want an option. And insurance has a price.\"*",
+  "objective": "I can explain calls and puts, the premium, and calculate the payoff of an option at expiry.",
+  "write": [
+    {
+      "heading": "1. What is an option?",
+      "body": "An **option** gives the buyer the **right, not the obligation**, to buy or sell at a fixed price, the **strike**, until or on a date, the **expiry**. The buyer pays a **premium** to the seller (the writer) at the start. It is a paper trade (→ L5).\n- **Call**: right to buy. Protects a buyer against rising prices.\n- **Put**: right to sell. Protects a seller against falling prices."
+    },
+    {
+      "heading": "2. Payoff at expiry",
+      "body": "Call payoff = max(price − strike, 0).\nPut payoff = max(strike − price, 0).\nProfit = payoff − premium.\nUnlike a swap (→ L25), the buyer can lose only the premium."
+    },
+    {
+      "heading": "3. Chris's put",
+      "body": "Example: put strike 75 USD/bbl, premium 2 USD/bbl, 100,000 bbl.\n- Price 70: payoff 5, profit (5 − 2) × 100,000 = **+300,000 USD**.\n- Price 80: no exercise, loss = premium = **−200,000 USD**, but the cargo gained.\nDraw: a flat line at −2 above 75, rising to the left below 75."
+    },
+    {
+      "heading": "4. Middle office check",
+      "body": "Check call or put, bought or sold, strike, expiry, volume and premium paid (→ L27: same care as the swap direction)."
+    }
+  ],
+  "check": [
+    {
+      "q": "What is the difference between a call and a put?",
+      "a": "A call is the right to buy at the strike; a put is the right to sell at the strike."
+    },
+    {
+      "q": "Call strike 80, premium 3, price at expiry 86. Payoff and profit per barrel?",
+      "a": "Payoff = 86 − 80 = 6 USD/bbl; profit = 6 − 3 = 3 USD/bbl (illustrative)."
+    },
+    {
+      "q": "What is the maximum loss of an option buyer?",
+      "a": "The premium paid."
+    }
+  ],
+  "read_more": "Options exist on exchanges (for example options on ICE Brent futures) and OTC. In oil, many OTC options are average-price options, called Asian options: the payoff uses the average price over a period, like a swap (see L32). An option seller receives the premium but can lose a lot if the market moves against them, so desks watch sold options closely. The strike, premium and volume here are illustrative; Northbridge and Chris are fictional. Next lessons: what makes the premium high or low (L30) and the Greeks (L31).",
+  "next": "Next lesson (L30): why Chris's premium is 2 USD and not 5: intrinsic value, time value and volatility.",
+  "concepts": [
+    "option",
+    "call",
+    "put",
+    "strike",
+    "premium",
+    "expiry",
+    "option payoff"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {"lesson": 5, "why": "options as a paper trade"},
+    {"lesson": 25, "why": "a swap locks the price both ways"},
+    {"lesson": 27, "why": "check the direction as for a swap"}
+  ]
+}

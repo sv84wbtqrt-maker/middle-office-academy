@@ -1,0 +1,57 @@
+{
+  "number": 28,
+  "date": "2026-12-04",
+  "module": "M3 · Instruments",
+  "title": "Review: your fourth week, the full life of Cargo NS-01",
+  "minutes": 11,
+  "story": "Friday evening, week four. Sam lays the NS-01 contract, the bill of lading and the clearing statement side by side on your desk. *\"One week, one cargo, six documents in your head. Tonight, no new words. Walk me through NS-01 from the contract to the hedge, and find the gap I hid in it.\"*",
+  "objective": "I can connect the six lessons of week four and use them to check Cargo NS-01 from contract to hedge.",
+  "write": [
+    {
+      "heading": "1. The week in six lines",
+      "body": "- **L22**: spot vs term; key clauses: quantity, quality, laycan, price formula (→ L22).\n- **L23**: Incoterms FOB, CIF, DES; where risk passes (→ L23).\n- **L24**: futures, initial and variation margin (→ L24).\n- **L25**: forward; swap = fixed against floating (→ L25).\n- **L26**: pricing period around the B/L; priced and unpriced volume (→ L26).\n- **L27**: futures are liquid and cleared; swaps match the index (→ L27)."
+    },
+    {
+      "heading": "2. Mini case: NS-01 tonight",
+      "body": "Example (illustrative numbers):\n- Loaded: **612,000 bbl** (tolerance ±5%). Bought FOB: at sea, the risk is ours.\n- Final price 78.50 USD/bbl, value **48,042,000 USD**.\n- Hedge: short 600 futures × 1,000 bbl = **600,000 bbl**.\n- Gap: 612,000 − 600,000 = **12,000 bbl not hedged**. Report it to Robin."
+    },
+    {
+      "heading": "3. Your evening questions",
+      "body": "Does the system volume match the B/L? Who carries the risk now? Is the hedge the same volume, the same index and the same days?"
+    }
+  ],
+  "check": [
+    {
+      "q": "The contract says 600,000 bbl ±5%. What is the maximum volume that can be loaded?",
+      "a": "600,000 × 1.05 = 630,000 bbl (L22)."
+    },
+    {
+      "q": "NS-01 is bought FOB. Who loses if oil is lost at sea after loading?",
+      "a": "Northbridge, the buyer: under FOB, risk passes at the load port (L23)."
+    },
+    {
+      "q": "Settlement of Brent futures goes from 79 to 80. Northbridge is short 600 lots. Variation margin?",
+      "a": "−1 × 600 × 1,000 = −600,000 USD, paid in cash to the clearing house (L24; illustrative numbers)."
+    },
+    {
+      "q": "Four of five pricing days are published. How many barrels of NS-01 are still unpriced?",
+      "a": "One fifth of 612,000 = 122,400 bbl (L26)."
+    }
+  ],
+  "read_more": "Flip back through L22 to L27 while you copy: each (→ L<n>) mark is a page to reread. All volumes, prices and margins are illustrative and Northbridge is fictional. A small gap between the physical volume and the hedge volume, like the 12,000 bbl here, is common because the loaded volume is only known at the bill of lading, while the hedge is often placed before. Desks typically adjust the hedge after loading, or accept a small open position within their limits (limits come in module 6).",
+  "next": "Next lesson (L29): Chris wants protection without giving up the upside: options, calls and puts.",
+  "concepts": [
+    "review m3 week 4",
+    "hedge volume gap"
+  ],
+  "review": true,
+  "request_ids": [],
+  "links": [
+    {"lesson": 22, "why": "contract clauses and tolerance"},
+    {"lesson": 23, "why": "FOB and transfer of risk"},
+    {"lesson": 24, "why": "futures margin"},
+    {"lesson": 25, "why": "forwards and swaps"},
+    {"lesson": 26, "why": "pricing period and unpriced volume"},
+    {"lesson": 27, "why": "futures vs swaps"}
+  ]
+}
