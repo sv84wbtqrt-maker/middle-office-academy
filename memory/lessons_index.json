@@ -663,7 +663,54 @@
     27
    ],
    "words": 224
+  },
+  {
+   "number": 30,
+   "date": "2026-12-15",
+   "module": "M3 · Instruments",
+   "title": "Options 2: intrinsic value, time value and volatility",
+   "minutes": 12,
+   "review": false,
+   "concepts": [
+    "intrinsic value",
+    "time value",
+    "in the money (itm)",
+    "at the money (atm)",
+    "out of the money (otm)",
+    "volatility",
+    "option premium drivers"
+   ],
+   "request_ids": [],
+   "links": [
+    29,
+    13,
+    9
+   ],
+   "words": 235
+  },
+  {
+   "number": 31,
+   "date": "2026-12-15",
+   "module": "M3 · Instruments",
+   "title": "Options 3: the Greeks in plain words",
+   "minutes": 12,
+   "review": false,
+   "concepts": [
+    "greeks",
+    "delta",
+    "gamma",
+    "vega",
+    "theta",
+    "delta-equivalent position"
+   ],
+   "request_ids": [],
+   "links": [
+    30,
+    24,
+    6
+   ],
+   "words": 225
   }
  ],
- "latest": 29
+ "latest": 31
 }

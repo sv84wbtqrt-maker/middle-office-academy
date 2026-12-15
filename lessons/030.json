@@ -1,0 +1,59 @@
+{
+  "number": 30,
+  "date": "2026-12-15",
+  "module": "M3 · Instruments",
+  "title": "Options 2: intrinsic value, time value and volatility",
+  "minutes": 12,
+  "story": "Tuesday, week five. A broker quotes Chris's put at 2 USD/bbl. Chris frowns: *\"Brent for next month is at 78. My strike is 75. The put is worth nothing today, so why do I pay 2 dollars?\"* Robin takes a pen: *\"Because you are not buying today. You are buying one month of maybe.\"* Sam turns to you: *\"Split the premium in two parts, and you will understand every option price we check.\"*",
+  "objective": "I can split an option premium into intrinsic value and time value, and name what makes a premium high or low.",
+  "write": [
+    {
+      "heading": "1. Two parts of a premium",
+      "body": "**Premium = intrinsic value + time value.**\n- **Intrinsic value**: what the option pays if exercised now: the payoff (→ L29) at today's price.\n- **Time value**: the rest. It pays for the chance that the price moves the right way before expiry."
+    },
+    {
+      "heading": "2. In, at or out of the money",
+      "body": "- **In the money (ITM)**: intrinsic value > 0. A put with strike above the price.\n- **At the money (ATM)**: strike = price.\n- **Out of the money (OTM)**: intrinsic value = 0. Premium = time value only."
+    },
+    {
+      "heading": "3. Chris's put",
+      "body": "Example (illustrative): next-month price 78 on the forward curve (→ L13), strike 75, premium 2.\nIntrinsic = max(75 − 78, 0) = 0. Time value = **2 USD/bbl**. The put is OTM.\nIf the price were 72: intrinsic = 3, so the premium is at least 3."
+    },
+    {
+      "heading": "4. What moves the premium",
+      "body": "- Price against strike: deeper ITM = higher.\n- **Time to expiry**: more time = higher. Time value falls to 0 at expiry.\n- **Volatility**: how much the price moves. More volatility = higher premium, for calls and puts.\nMiddle office checks the volatility used to value options, from an independent source (→ L9)."
+    }
+  ],
+  "check": [
+    {
+      "q": "Call strike 70, price 76, premium 9. Intrinsic value and time value?",
+      "a": "Intrinsic = 76 − 70 = 6 USD/bbl; time value = 9 − 6 = 3 USD/bbl (illustrative)."
+    },
+    {
+      "q": "What is the time value of an option at expiry?",
+      "a": "Zero: no time is left for the price to move, so the premium equals the intrinsic value."
+    },
+    {
+      "q": "Volatility goes up. What happens to the premium of a put?",
+      "a": "It goes up (all else equal), because a bigger price move is more likely; the same is true for a call."
+    }
+  ],
+  "read_more": "Desks typically value standard options with a pricing model such as Black-76 (a version of Black-Scholes for options on futures and forwards). The main inputs are the forward price, the strike, the time to expiry, the interest rate and the volatility. All of them can be observed in the market except volatility: the model needs an expected volatility, called implied volatility when it is read back from quoted option prices. That is why middle office and risk teams usually verify volatilities against broker quotes or exchange settlement data, the same way they verify forward prices. The numbers here are illustrative; Northbridge, Chris and Robin are fictional. Volatility surfaces come later in the course (module 8).",
+  "next": "Next lesson (L31): Chris buys the put, and Robin asks for its delta: the Greeks in plain words.",
+  "concepts": [
+    "intrinsic value",
+    "time value",
+    "in the money (itm)",
+    "at the money (atm)",
+    "out of the money (otm)",
+    "volatility",
+    "option premium drivers"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {"lesson": 29, "why": "intrinsic value is the payoff at today's price"},
+    {"lesson": 13, "why": "the option's underlying price comes from the forward curve"},
+    {"lesson": 9, "why": "independent sources for valuation inputs"}
+  ]
+}

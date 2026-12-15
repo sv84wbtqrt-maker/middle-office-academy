@@ -8,11 +8,11 @@
   "600,000 bbl cargo": "hedge example in L5, became Cargo NS-01 in L20",
   "Dana": "gas and power trader, leads L10 (gas hubs), L11 (power markets) and L12 (carbon)",
   "Forward curves": "introduced in L13 (TTF curve example); shapes (contango/backwardation) in L15; time spreads in L16",
-  "Robin": "market risk manager, first appears in L15 (curve shapes), back in L16 (spreads); L24 daily settlement, L25 Dated Brent swap vs futures (basis risk planted for L33); L27 prefers the swap for NS-01; L29 'insurance has a price'",
+  "Robin": "market risk manager, first appears in L15 (curve shapes), back in L16 (spreads); L24 daily settlement, L25 Dated Brent swap vs futures (basis risk planted for L33); L27 prefers the swap for NS-01; L29 'insurance has a price'; L30 'one month of maybe' (time value); L31 asks for the put's delta in the position report",
   "Lee": "back office / operations, first appears in L18 (exchange vs OTC); brings the NS-01 contract in L22; L23 Incoterm on page two of NS-01 contract; L24 clearing broker margin email; L26 brings the bill of lading",
   "Spreads": "L16 time/location/quality; L17 crack, spark, dark (illustrative clean spark = 2 EUR/MWh); power spread object planned later",
   "Freight": "L19: voyage vs time charter, Worldscale, demurrage; Chris's North Sea to Mediterranean arbitrage; Cargo NS-01 (600,000 bbl) can sail on an Aframax",
-  "Chris put option": "introduced in L29: put strike 75 USD/bbl, premium 2 USD/bbl, 100,000 bbl, on a new cargo for next month (illustrative, not yet traded); to reuse in L30 (premium drivers), L31 (Greeks), M5 option P&L"
+  "Chris put option": "introduced in L29: put strike 75 USD/bbl, premium 2 USD/bbl, 100,000 bbl on a new cargo for next month (illustrative); L30: next-month price 78, OTM, intrinsic 0, time value 2; L31: bought by Chris, delta -0.35 = -35,000 bbl delta-equivalent, cargo + put = +65,000 bbl net long (illustrative); to reuse in L32 (Asian options) and M5 option P&L (lesson 54)"
  },
- "pace_notes": "All rated lessons right/right (L1-L3, L5-L10, L12, L14-L26). Keep 190 to 260 words to copy. M3: L27 futures vs swaps, L28 review (recap L22-L27), L29 options 1 (calls, puts, payoff). Next: L30 options 2 (intrinsic/time value, volatility, reuse Chris's put), L31 Greeks, L32 exotics, L33 hedging and basis risk, L34 netting, L35 review."
+ "pace_notes": "All rated lessons right/right (L1-L3, L5-L10, L12, L14-L28). Keep 190 to 260 words to copy. M3: L29 options 1, L30 options 2 (intrinsic/time value, volatility), L31 Greeks (delta-equivalent). Next: L32 exotics (Asian options, tolling, storage, swing), L33 hedging and basis risk, L34 netting, L35 review (recap L29-L34)."
 }

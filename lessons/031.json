@@ -1,0 +1,58 @@
+{
+  "number": 31,
+  "date": "2026-12-15",
+  "module": "M3 · Instruments",
+  "title": "Options 3: the Greeks in plain words",
+  "minutes": 12,
+  "story": "Wednesday, week five. Chris buys the put: strike 75, 100,000 bbl, premium 2. Ten minutes later Robin is at your desk: *\"Good. Now, how many barrels does that put really hold in the position report? 100,000? Zero? Neither.\"* Sam smiles: *\"Robin speaks Greek. Four letters, and each one answers one simple question.\"*",
+  "objective": "I can explain delta, gamma, vega and theta in plain words and turn an option into a delta-equivalent position.",
+  "write": [
+    {
+      "heading": "1. Four questions, four Greeks",
+      "body": "- **Delta**: the price goes up 1 USD. How much does the option value change?\n- **Gamma**: the price moves. How fast does delta change?\n- **Vega**: volatility goes up 1 point. How much does the value change (→ L30)?\n- **Theta**: one day passes. How much time value is lost?"
+    },
+    {
+      "heading": "2. Delta, the one used every day",
+      "body": "Call delta: between 0 and 1. Put delta: between −1 and 0.\nDeep ITM: close to 1 (or −1). Deep OTM: close to 0. ATM: about 0.5 (or −0.5).\n**Delta-equivalent position** = delta × volume."
+    },
+    {
+      "heading": "3. Chris's put in the report",
+      "body": "Example (illustrative): put delta −0.35, 100,000 bbl.\nDelta-equivalent = −0.35 × 100,000 = **−35,000 bbl**, like being short 35 futures of 1,000 bbl (→ L24).\nCargo + put: +100,000 − 35,000 = **+65,000 bbl** net long today. If prices fall, delta goes towards −1 (gamma), and the protection grows."
+    },
+    {
+      "heading": "4. Middle office check",
+      "body": "The position report (→ L6) shows options as delta-equivalent volumes, not full volumes. Check that the delta comes from the official model and today's curve."
+    }
+  ],
+  "check": [
+    {
+      "q": "A call on 50,000 bbl has a delta of 0.6. What is the delta-equivalent position?",
+      "a": "0.6 × 50,000 = +30,000 bbl long (illustrative)."
+    },
+    {
+      "q": "Which Greek tells you how much value a bought option loses each day?",
+      "a": "Theta (time decay)."
+    },
+    {
+      "q": "Why is the delta of an OTM put close to 0?",
+      "a": "Because it will probably expire worthless: a small price move changes its value very little."
+    }
+  ],
+  "read_more": "The Greeks come from the pricing model (for example Black-76) and change every day with the price, the volatility and the time left. Risk teams typically report delta by product and month (to add options to futures, swaps and cargoes in one exposure), and also follow vega and gamma for books with many options. A bought option usually has positive gamma and vega and negative theta: it gains from big moves and loses a little each quiet day. A sold option is the reverse. The delta of -0.35 here is illustrative; Northbridge and the characters are fictional. Option P&L explained by the Greeks comes in module 5.",
+  "next": "Next lesson (L32): beyond calls and puts: Asian options, tolling, storage and swing contracts.",
+  "concepts": [
+    "greeks",
+    "delta",
+    "gamma",
+    "vega",
+    "theta",
+    "delta-equivalent position"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {"lesson": 30, "why": "vega measures the effect of volatility"},
+    {"lesson": 24, "why": "delta expressed as futures lots"},
+    {"lesson": 6, "why": "options in the daily position report"}
+  ]
+}

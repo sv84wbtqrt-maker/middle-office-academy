@@ -271,3 +271,22 @@ department of TotalEnergies. Long-term course, 15 minutes of handwriting per day
 - Planted for later: intrinsic/time value and volatility (L30), Greeks (L31), Asian options (L32), option P&L (M5 lesson 54).
 - Words to copy: 224.
 - Learner feedback seen: L1 to L3, L5 to L10, L12, L14 to L26 right/right; L4, L11, L13 written without feedback. W = 26, target = 29, N = 26, so L27, L28 and L29 prepared. No questions in the Sheet.
+
+## Lesson 30 · 2026-12-15 · Options 2: intrinsic value, time value and volatility
+- Module: M3 · Instruments
+- Taught: premium = intrinsic value + time value; ITM/ATM/OTM; Chris's put strike 75 with next-month price 78 = OTM, intrinsic 0, time value 2 (illustrative); premium drivers: price vs strike, time to expiry, volatility; MO checks volatility from an independent source.
+- Links made: (→ L29) payoff, (→ L13) forward curve (older lesson), (→ L9) independent price sources (older lesson).
+- Story: Tuesday week five, broker quotes the put at 2 USD; Chris asks why pay for an option worth nothing today; Robin: "one month of maybe".
+- Facts used (read_more only): Black-76 typically used for options on futures/forwards; implied volatility; volatilities verified against broker or exchange data.
+- Planted for later: volatility surfaces (module 8, lesson 87), vega (L31).
+- Words to copy: 235.
+- Learner feedback seen: L1 to L3, L5 to L10, L12, L14 to L28 right/right; L4, L11, L13 written without feedback. W = 28, target = 31, N = 29, so L30 and L31 prepared. No questions in the Sheet.
+
+## Lesson 31 · 2026-12-15 · Options 3: the Greeks in plain words
+- Module: M3 · Instruments
+- Taught: delta, gamma, vega, theta as four simple questions; delta ranges (call 0 to 1, put -1 to 0, ATM about ±0.5); delta-equivalent position = delta × volume; Chris's put delta -0.35 × 100,000 = -35,000 bbl = short 35 futures; cargo + put = +65,000 bbl net long (illustrative); position report shows delta-equivalent volumes.
+- Links made: (→ L30) volatility/vega, (→ L24) futures lots, (→ L6) position report (older lesson).
+- Story: Wednesday week five, Chris buys the put (now traded: strike 75, premium 2, 100,000 bbl); Robin asks how many barrels it holds in the report.
+- Facts used (read_more only): bought options long gamma/vega, short theta; risk teams report delta by product and month.
+- Planted for later: option P&L explained by Greeks (M5 lesson 54), sensitivities (lesson 74).
+- Words to copy: 225.
