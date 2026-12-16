@@ -1,0 +1,66 @@
+{
+  "number": 32,
+  "date": "2026-12-16",
+  "module": "M3 · Instruments",
+  "title": "Beyond calls and puts: Asian options, tolling, storage and swing",
+  "minutes": 13,
+  "story": "Thursday, week five. Robin drops four deal files on your desk. *\"Chris's put is a plain option. Most energy deals with options inside do not look like that. Some hide the option in a contract: a power plant, a gas tank, a flexible supply deal. Your job is to see the option behind the paper.\"*",
+  "objective": "I can describe four common structured energy deals and say which option is hidden in each one.",
+  "write": [
+    {
+      "heading": "1. Asian option",
+      "body": "The payoff uses the **average price** over a period, not the price on one day. It fits physical deals priced on an average (→ L26). Averaging makes the price move less, so the premium is typically lower than for a plain option."
+    },
+    {
+      "heading": "2. Tolling",
+      "body": "A **tolling deal**: the desk pays a fee to use a power plant. It brings the gas and gets the power. It runs the plant only when the spark spread (→ L17) pays. So it is like a series of **options on the spark spread**."
+    },
+    {
+      "heading": "3. Storage",
+      "body": "A **storage deal** rents space in a gas tank or cavern. Buy and inject when gas is cheap, withdraw and sell when it is dear. In contango (→ L15), the later price is higher, so storage has value. Limits: injection and withdrawal rates, capacity."
+    },
+    {
+      "heading": "4. Swing contract",
+      "body": "A **swing contract** lets the buyer take a flexible volume each day, between a minimum and a maximum. Each day the buyer chooses: like many small options. Often there is a yearly minimum to pay for (**take-or-pay**)."
+    },
+    {
+      "heading": "5. Middle office check",
+      "body": "Check that the hidden option is in the valuation, not only the fixed part. A flexible deal booked as a fixed volume is wrong."
+    }
+  ],
+  "check": [
+    {
+      "q": "Why is an Asian option usually cheaper than a plain option?",
+      "a": "Because the average price moves less than the price on one single day, so volatility is lower and the premium is lower."
+    },
+    {
+      "q": "In a tolling deal, when does the desk run the plant?",
+      "a": "Only when the spark spread (power price minus gas and carbon costs) is positive, so the plant makes a margin."
+    },
+    {
+      "q": "Which curve shape gives value to a storage deal?",
+      "a": "Contango: later prices are higher than near prices, so buying now and selling later can pay."
+    },
+    {
+      "q": "What is take-or-pay in a swing contract?",
+      "a": "A yearly minimum volume: if the buyer takes less, it still pays for the minimum (typically)."
+    }
+  ],
+  "read_more": "Average-price (Asian) options are widely used in oil because many physical cargoes and swaps settle on monthly or period averages. Tolling, storage and swing contracts are typically valued as real options: the holder chooses each day or hour how to use the asset. Their valuation needs volatility and, for tolling, the correlation between power and gas prices. Exact terms (fees, rates, minimums) vary by contract. Northbridge and the characters are fictional.",
+  "next": "Next lesson (L33): what hedging is, what it is not, and the basis risk Robin warned about on Cargo NS-01.",
+  "concepts": [
+    "asian option",
+    "tolling",
+    "storage deal",
+    "swing contract",
+    "take-or-pay",
+    "real option"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {"lesson": 26, "why": "average pricing period, the reason for Asian options"},
+    {"lesson": 17, "why": "tolling is an option on the spark spread"},
+    {"lesson": 15, "why": "contango gives value to storage"}
+  ]
+}

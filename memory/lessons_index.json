@@ -710,7 +710,52 @@
     6
    ],
    "words": 225
+  },
+  {
+   "number": 32,
+   "date": "2026-12-16",
+   "module": "M3 · Instruments",
+   "title": "Beyond calls and puts: Asian options, tolling, storage and swing",
+   "minutes": 13,
+   "review": false,
+   "concepts": [
+    "asian option",
+    "tolling",
+    "storage deal",
+    "swing contract",
+    "take-or-pay",
+    "real option"
+   ],
+   "request_ids": [],
+   "links": [
+    26,
+    17,
+    15
+   ],
+   "words": 258
+  },
+  {
+   "number": 33,
+   "date": "2026-12-16",
+   "module": "M3 · Instruments",
+   "title": "Hedging: what it is, what it is not, and basis risk",
+   "minutes": 11,
+   "review": false,
+   "concepts": [
+    "hedge definition",
+    "basis",
+    "basis risk",
+    "over-hedging",
+    "hedge mismatch check"
+   ],
+   "request_ids": [],
+   "links": [
+    28,
+    24,
+    5
+   ],
+   "words": 206
   }
  ],
- "latest": 31
+ "latest": 33
 }

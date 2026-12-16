@@ -290,3 +290,22 @@ department of TotalEnergies. Long-term course, 15 minutes of handwriting per day
 - Facts used (read_more only): bought options long gamma/vega, short theta; risk teams report delta by product and month.
 - Planted for later: option P&L explained by Greeks (M5 lesson 54), sensitivities (lesson 74).
 - Words to copy: 225.
+
+## Lesson 32 · 2026-12-16 · Beyond calls and puts: Asian options, tolling, storage and swing
+- Module: M3 · Instruments
+- Taught: Asian option (average price, typically cheaper premium); tolling (fee to use a plant, series of spark spread options); storage (inject cheap, withdraw dear, value from contango, rate and capacity limits); swing contract (daily flexible volume between min and max, take-or-pay); MO check: hidden option must be in the valuation, a flexible deal booked as fixed volume is wrong.
+- Links made: (→ L26) averaging/pricing period, (→ L17) spark spread (older lesson), (→ L15) contango (older lesson).
+- Story: Thursday week five, Robin drops four deal files: "see the option behind the paper".
+- Facts used (read_more only): Asian options common in oil because cargoes and swaps settle on averages; structured deals valued as real options, tolling needs power/gas correlation; terms vary by contract.
+- Planted for later: valuation of structured deals (module 8), gas storage and swing in the gas book.
+- Words to copy: 258.
+- Learner feedback seen: L1 to L3, L5 to L10, L12, L14 to L30 right/right; L4, L11, L13 written without feedback. W = 30, target = 33, N = 31, so L32 and L33 prepared. No questions in the Sheet.
+
+## Lesson 33 · 2026-12-16 · Hedging: what it is, what it is not, and basis risk
+- Module: M3 · Instruments
+- Taught: hedge = trade moving opposite to an exposure, goal reduce risk not profit; same volume/index/dates; what a hedge is not (profit tool, perfect, a bet; over-hedging creates a new position); basis = exposure price − hedge price; basis risk; NS-01 example: Dated Brent −2, futures −1.50, cargo −1,224,000, futures +900,000, net −324,000 USD (illustrative); MO check volume/index/dates.
+- Links made: (→ L5) hedge definition (older lesson), (→ L24) ICE Brent futures, (→ L28) 12,000 bbl not hedged.
+- Story: Friday morning week five, NS-01 shows a small loss despite the hedge; Robin names the gap.
+- Facts used (read_more only): futures liquid but rarely match the physical index; swap reduces index basis but adds credit risk; timing basis; hedge accounting (IFRS 9) later.
+- Planted for later: netting (L34), review L35 (recap L29-L34), hedge accounting, open position limits (M6).
+- Words to copy: 206.

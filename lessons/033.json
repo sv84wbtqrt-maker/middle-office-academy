@@ -1,0 +1,61 @@
+{
+  "number": 33,
+  "date": "2026-12-16",
+  "module": "M3 · Instruments",
+  "title": "Hedging: what it is, what it is not, and basis risk",
+  "minutes": 11,
+  "story": "Friday morning, week five. The NS-01 report shows a small loss, even though the cargo is hedged. Chris is surprised: *\"I sold 600 futures. Why do I still lose?\"* Robin smiles: *\"Because you hedged Brent futures, and you own Dated Brent. Close is not the same. That gap has a name.\"*",
+  "objective": "I can explain what a hedge does, what it does not do, and calculate the effect of basis risk.",
+  "write": [
+    {
+      "heading": "1. What a hedge is",
+      "body": "A **hedge** is a trade that moves the opposite way to an exposure (→ L5). Goal: reduce the risk of a loss, not make a profit. A good hedge has the same volume, index and dates as the exposure."
+    },
+    {
+      "heading": "2. What a hedge is not",
+      "body": "- Not a profit tool: it also removes gains.\n- Not perfect: some risk stays.\n- Not a bet: a hedge bigger than the exposure creates a new position."
+    },
+    {
+      "heading": "3. Basis risk",
+      "body": "**Basis** = price of the exposure − price of the hedge. **Basis risk**: the two prices do not move by the same amount. For NS-01: cargo on Dated Brent, hedge on ICE Brent futures (→ L24)."
+    },
+    {
+      "heading": "4. NS-01 example",
+      "body": "Example (illustrative): Dated Brent falls 2 USD/bbl, futures fall 1.50.\nCargo: −2 × 612,000 = **−1,224,000 USD**.\nFutures: +1.50 × 600,000 = **+900,000 USD**.\nNet: **−324,000 USD**. Causes: basis risk and 12,000 bbl not hedged (→ L28)."
+    },
+    {
+      "heading": "5. Middle office check",
+      "body": "Compare exposure and hedge: volume, index, dates. Report the gaps."
+    }
+  ],
+  "check": [
+    {
+      "q": "Give the formula of the basis.",
+      "a": "Basis = price of the exposure − price of the hedge (here Dated Brent − ICE Brent futures)."
+    },
+    {
+      "q": "Name three ways a hedge can be different from its exposure.",
+      "a": "Volume (e.g. 600,000 vs 612,000 bbl), index (futures vs Dated Brent), dates (futures month vs pricing period)."
+    },
+    {
+      "q": "Why is a hedge bigger than the exposure a problem?",
+      "a": "The extra part is not a hedge: it creates a new open position, so a new risk."
+    }
+  ],
+  "read_more": "Basis risk is a normal part of hedging with liquid instruments: futures are easy to trade, but they rarely match the physical index exactly. This is why Robin preferred a Dated Brent swap for NS-01 (L25, L27): it reduces index basis risk but adds counterparty credit risk. Timing basis also exists when the hedge dates differ from the pricing period (L26). Under accounting rules (for example IFRS 9), hedge accounting has its own tests; this comes later in the course. All numbers are illustrative; Northbridge is fictional.",
+  "next": "Next lesson (L34): netting a book: how many trades become one position.",
+  "concepts": [
+    "hedge definition",
+    "basis",
+    "basis risk",
+    "over-hedging",
+    "hedge mismatch check"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {"lesson": 28, "why": "12,000 bbl not hedged on NS-01"},
+    {"lesson": 24, "why": "the ICE Brent futures hedge"},
+    {"lesson": 5, "why": "first definition of a hedge"}
+  ]
+}
