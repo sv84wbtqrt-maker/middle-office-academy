@@ -1,0 +1,52 @@
+{
+  "number": 35,
+  "date": "2026-12-17",
+  "module": "M3 · Instruments",
+  "title": "Review: your fifth week, from options to a netted book",
+  "minutes": 10,
+  "story": "Friday evening, week five ends module 3. Sam closes the door and writes one line on the board: *\"Put, 75, 100,000 bbl.\"* *\"Tonight, no new words. One option, one cargo, one book. Tell me what it is worth, what it protects, and how it sits in Chris's position.\"*",
+  "objective": "I can connect the six lessons of week five and use them on Chris's put and his book.",
+  "write": [
+    {
+      "heading": "1. The week in six lines",
+      "body": "- **L29**: call, put, strike, premium; profit = payoff − premium (→ L29).\n- **L30**: premium = intrinsic + time value; volatility (→ L30).\n- **L31**: delta, gamma, vega, theta (→ L31).\n- **L32**: Asian, tolling, storage, swing (→ L32).\n- **L33**: hedge; basis risk (→ L33).\n- **L34**: net by bucket; gross vs net (→ L34)."
+    },
+    {
+      "heading": "2. Mini case: Chris's put at expiry",
+      "body": "Example (illustrative): put strike 75, premium 2, 100,000 bbl. At expiry, price = 72.\n- ITM. Payoff: (75 − 72) × 100,000 = **300,000 USD**.\n- Profit: 300,000 − 200,000 = **+100,000 USD**.\n- Time value is now 0. The put protects only below 75."
+    },
+    {
+      "heading": "3. Your evening questions",
+      "body": "Is the option in the book with strike, expiry and premium? Is its delta in the position? Is the hedge on the same index and dates?"
+    }
+  ],
+  "check": [
+    {
+      "q": "At expiry the price is 80. What is the result of Chris's put?",
+      "a": "OTM, payoff 0. Result = −premium = −2 × 100,000 = −200,000 USD (the cost of the insurance)."
+    },
+    {
+      "q": "Which Greek tells you how many barrels the put holds in the position?",
+      "a": "Delta: delta × volume = delta-equivalent volume (e.g. −0.35 × 100,000 = −35,000 bbl)."
+    },
+    {
+      "q": "Net is +12,000 bbl in Month 1. Gross is 1,212,000 bbl. Which one shows the price risk?",
+      "a": "The net (+12,000 bbl long). The gross only shows the size of the activity."
+    }
+  ],
+  "read_more": "This review closes module 3 (instruments). Module 4 starts with the trade lifecycle: what happens to a trade from the moment Chris agrees it to the moment cash is paid, and where middle office checks it. All numbers are illustrative; Northbridge is fictional.",
+  "next": "Next lesson (L36): the trade lifecycle, from deal to cash.",
+  "concepts": [
+    "review week five"
+  ],
+  "review": true,
+  "request_ids": [],
+  "links": [
+    {"lesson": 29, "why": "calls, puts, payoff"},
+    {"lesson": 30, "why": "intrinsic and time value"},
+    {"lesson": 31, "why": "the Greeks"},
+    {"lesson": 32, "why": "structured deals"},
+    {"lesson": 33, "why": "hedging and basis risk"},
+    {"lesson": 34, "why": "netting a book"}
+  ]
+}

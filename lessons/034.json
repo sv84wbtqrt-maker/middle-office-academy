@@ -1,0 +1,57 @@
+{
+  "number": 34,
+  "date": "2026-12-17",
+  "module": "M3 · Instruments",
+  "title": "Netting a book: how many trades become one position",
+  "minutes": 10,
+  "story": "Friday afternoon, week five. Sam prints Chris's crude book: cargoes, futures and one put, line after line. *\"Chris does not ask 'how many trades do I have?' He asks 'am I long or short, and by how much?' Your job before the evening: turn these lines into one number per bucket.\"*",
+  "objective": "I can net the trades of a book by product and month, and explain the difference between gross and net position.",
+  "write": [
+    {
+      "heading": "1. Long, short, net",
+      "body": "A **book** is a group of trades managed together (→ L2). Each trade has a sign: **long** (bought) = +, **short** (sold) = −. **Netting** = adding the signed volumes. The result is the **net position**: the real price risk."
+    },
+    {
+      "heading": "2. Net by bucket",
+      "body": "We net only inside a **bucket**: same product, same index, same delivery month. Two months or two indices are not the same risk (time spread, basis → L33). Options count with their **delta-equivalent** volume (→ L31)."
+    },
+    {
+      "heading": "3. Example (illustrative)",
+      "body": "| Trade | Month 1 (bbl) | Month 2 (bbl) |\n|---|---|---|\n| NS-01 cargo | +612,000 | |\n| Futures | −600,000 | |\n| New cargo | | +100,000 |\n| Put (delta −0.35) | | −35,000 |\n| **Net** | **+12,000** | **+65,000** |\n\nThe +12,000 bbl is the gap found before (→ L28)."
+    },
+    {
+      "heading": "4. Gross vs net",
+      "body": "**Gross** = sum of volumes without signs: here 1,347,000 bbl. It shows activity. **Net** shows risk. A small net can hide a big gross: check both."
+    }
+  ],
+  "check": [
+    {
+      "q": "Why can't you net a Month 1 trade with a Month 2 trade?",
+      "a": "They are different buckets: the two months can move by different amounts (time spread), so one does not cancel the risk of the other."
+    },
+    {
+      "q": "How does an option enter the net position?",
+      "a": "With its delta-equivalent volume: delta × volume (e.g. −0.35 × 100,000 = −35,000 bbl)."
+    },
+    {
+      "q": "A trade booked short instead of long: what happens to the net?",
+      "a": "The net changes by twice the volume (e.g. +100,000 becomes −100,000: a swing of 200,000 bbl). The position report is wrong."
+    }
+  ],
+  "read_more": "In practice, risk systems typically show positions in buckets by commodity, index (or location) and delivery period, often in barrels, tonnes or MWh, with options shown as delta-equivalent volumes. Netting a position is not the same as netting payments: payment netting (paying one net amount to a counterparty instead of many) comes in module 4 (lesson 44). Positions are later compared with limits (module 6). All numbers are illustrative; Northbridge is fictional.",
+  "next": "Next lesson (L35): review of week five, from options to a netted book.",
+  "concepts": [
+    "netting",
+    "net position",
+    "position bucket",
+    "gross vs net position"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {"lesson": 2, "why": "definition of a book"},
+    {"lesson": 31, "why": "delta-equivalent volume of an option"},
+    {"lesson": 33, "why": "basis: two indices are not the same risk"},
+    {"lesson": 28, "why": "the 12,000 bbl gap on NS-01"}
+  ]
+}

@@ -309,3 +309,21 @@ department of TotalEnergies. Long-term course, 15 minutes of handwriting per day
 - Facts used (read_more only): futures liquid but rarely match the physical index; swap reduces index basis but adds credit risk; timing basis; hedge accounting (IFRS 9) later.
 - Planted for later: netting (L34), review L35 (recap L29-L34), hedge accounting, open position limits (M6).
 - Words to copy: 206.
+
+## Lesson 34 · 2026-12-17 · Netting a book: how many trades become one position
+- Module: M3 · Instruments
+- Taught: long +, short −; netting = sum of signed volumes; net position = price risk; net only inside a bucket (same product, index, month); options with delta-equivalent volume; table of Chris's book: Month 1 NS-01 +612,000 − futures 600,000 = +12,000; Month 2 new cargo +100,000 − put delta 35,000 = +65,000; gross 1,347,000 bbl vs net (illustrative); a sign error swings the net by twice the volume.
+- Links made: (→ L2) book (older lesson), (→ L31) delta-equivalent, (→ L33) basis, (→ L28) 12,000 bbl gap.
+- Story: Friday afternoon week five, Sam prints Chris's crude book and asks for one number per bucket. New story object: Chris's book.
+- Facts used (read_more only): risk systems typically show positions by commodity, index/location and period, options as delta-equivalent; position netting differs from payment netting (L44).
+- Planted for later: payment netting (L44), position limits (M6).
+- Words to copy: 193.
+- Learner feedback seen: L1 to L3, L5 to L10, L12, L14 to L32 right/right; L4, L11, L13 written without feedback. W = 32, target = 35, N = 33, so L34 and L35 prepared. No questions in the Sheet.
+
+## Lesson 35 · 2026-12-17 · Review: your fifth week, from options to a netted book
+- Module: M3 · Instruments (review, no new concept; closes module 3)
+- Taught: recap L29-L34 in six lines; mini case: Chris's put at expiry, price 72, ITM, payoff 300,000, profit +100,000 USD, time value 0 (illustrative); evening questions (option fields in the book, delta in the position, hedge index and dates).
+- Links made: (→ L29) to (→ L34).
+- Story: Friday evening week five, Sam writes "Put, 75, 100,000 bbl" on the board.
+- Planted for later: M4 trade lifecycle from L36; option P&L (M5 lesson 54).
+- Words to copy: 181.
