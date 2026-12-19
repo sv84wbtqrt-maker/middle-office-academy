@@ -798,7 +798,29 @@
     34
    ],
    "words": 181
+  },
+  {
+   "number": 36,
+   "date": "2026-12-19",
+   "module": "M4 · Trade lifecycle and systems",
+   "title": "The trade lifecycle: from deal to cash",
+   "minutes": 13,
+   "review": false,
+   "concepts": [
+    "trade lifecycle",
+    "trade capture",
+    "trade validation",
+    "trade closed"
+   ],
+   "request_ids": [],
+   "links": [
+    1,
+    26,
+    6,
+    34
+   ],
+   "words": 255
   }
  ],
- "latest": 35
+ "latest": 36
 }

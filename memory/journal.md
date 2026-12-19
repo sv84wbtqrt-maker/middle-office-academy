@@ -327,3 +327,13 @@ department of TotalEnergies. Long-term course, 15 minutes of handwriting per day
 - Story: Friday evening week five, Sam writes "Put, 75, 100,000 bbl" on the board.
 - Planted for later: M4 trade lifecycle from L36; option P&L (M5 lesson 54).
 - Words to copy: 181.
+
+## Lesson 36 · 2026-12-19 · The trade lifecycle: from deal to cash
+- Module: M4 · Trade lifecycle and systems (first lesson of module 4)
+- Taught: six steps (deal, capture, validation, confirmation, delivery, invoicing and settlement), trade closed; valuation and risk every day until closed; owners typically FO (deal, often capture), MO (validation, daily P&L and risk), BO/operations (confirmation, delivery, invoicing, settlement); errors caught early cost less (wrong P&L, net position, invoice, dispute).
+- Links made: (→ L1) three offices (older lesson), (→ L26) B/L, (→ L6) daily reports (older lesson), (→ L34) net position.
+- Story: Monday week six, Sam pins a strip from "Cargo NS-01" to a euro sign: "learn the road".
+- Facts used (read_more only): split of steps between teams varies by firm; paper trades have no delivery; credit check before the deal.
+- Planted for later: trade ticket (L37), ETRM (L38), validation (L40), confirmations (L41), invoicing and settlement (L44), NS-01 full lifecycle (L48).
+- Words to copy: 255.
+- Learner feedback seen: L1 to L3, L5 to L10, L12, L14 to L33 right/right; L4, L11, L13 written without feedback. W = 33, target = 36, N = 35, so only L36 prepared. No questions in the Sheet.

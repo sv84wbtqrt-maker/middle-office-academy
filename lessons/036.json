@@ -1,0 +1,57 @@
+{
+  "number": 36,
+  "date": "2026-12-19",
+  "module": "M4 · Trade lifecycle and systems",
+  "title": "The trade lifecycle: from deal to cash",
+  "minutes": 13,
+  "story": "Monday, week six. A new module starts. Sam pins a long strip of paper on the wall, with Cargo NS-01 written at the left end and a euro sign at the right end. *\"For five weeks you learned what we trade. Now you learn how a trade lives. NS-01 was a phone call between Chris and a seller. One day it will be cash in a bank account. Between the two, six steps, and three teams. Today, learn the road.\"*",
+  "objective": "I can list the six steps of a trade's life, say which team owns each step, and explain why middle office wants errors caught early.",
+  "write": [
+    {
+      "heading": "1. Six steps from deal to cash",
+      "body": "1. **Deal**: the trader agrees product, volume, price and dates with a counterparty (front office → L1).\n2. **Capture**: the trade is booked in the trading system, typically the same day.\n3. **Validation**: middle office checks the booking against the deal.\n4. **Confirmation**: both parties confirm the terms in writing.\n5. **Delivery**: the oil, gas or power moves, with its documents (B/L → L26).\n6. **Invoicing and settlement**: an invoice is sent and cash is paid. Then the trade is **closed**."
+    },
+    {
+      "heading": "2. Draw it",
+      "body": "Draw: six boxes in a line, from Deal to Cash. Above them, one long bar: **Valuation and risk, every day** (→ L6). A trade is valued and counted in the position every day, until it is closed."
+    },
+    {
+      "heading": "3. Who owns each step (typically)",
+      "body": "| Team | Steps |\n|---|---|\n| Front office | Deal, often capture |\n| Middle office | Validation, daily P&L and risk |\n| Back office / operations | Confirmation, delivery, invoicing, settlement |"
+    },
+    {
+      "heading": "4. Why early is better",
+      "body": "An error at capture travels down the road: wrong P&L, wrong net position (→ L34), wrong invoice. Found at validation, it costs one correction. Found at settlement, it can cost a dispute with the counterparty."
+    }
+  ],
+  "check": [
+    {
+      "q": "Give the six steps of the trade lifecycle in order.",
+      "a": "Deal, capture, validation, confirmation, delivery, invoicing and settlement."
+    },
+    {
+      "q": "Which step belongs to middle office, and what runs every day until the trade is closed?",
+      "a": "Validation (checking the booking against the deal). Every day: valuation, P&L and risk (the trade stays in the position)."
+    },
+    {
+      "q": "Why is an error found at validation cheaper than one found at settlement?",
+      "a": "At validation it is one correction in the system. Later it has already given a wrong P&L, a wrong position and maybe a wrong invoice, and it can lead to a dispute."
+    }
+  ],
+  "read_more": "The steps and their owners vary between companies: in some firms traders capture their own trades, in others a trade support or deal capture team does it, and the split between middle and back office is not the same everywhere. A physical trade (like NS-01) has a long delivery step with ships, documents and inspections; a paper trade such as a swap or a future has no delivery, only a cash settlement (→ L5). Some steps also happen before the deal: for example, a credit check of the counterparty. Each step of this road gets its own lesson in module 4: trade ticket (L37), trading systems (L38), validation (L40), confirmations (L41), invoicing and settlement (L44). Northbridge is fictional.",
+  "next": "Next lesson (L37): trade capture, what a trade ticket contains.",
+  "concepts": [
+    "trade lifecycle",
+    "trade capture",
+    "trade validation",
+    "trade closed"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {"lesson": 1, "why": "front, middle and back office: who owns each step"},
+    {"lesson": 26, "why": "the bill of lading as a delivery document"},
+    {"lesson": 6, "why": "daily valuation and risk reports of middle office"},
+    {"lesson": 34, "why": "a booking error makes the net position wrong"}
+  ]
+}
