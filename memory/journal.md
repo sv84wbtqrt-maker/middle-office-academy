@@ -396,3 +396,13 @@ department of TotalEnergies. Long-term course, 15 minutes of handwriting per day
 - Planted for later: letters of credit and close-out netting (module 7), amendments (L45).
 - Words to copy: 203.
 - Learner feedback seen: L1 to L3, L5 to L10, L12, L14 to L33, L35, L36 right/right; L4, L11, L13, L34 written without feedback. W = 36, target = 44 (new reserve of 7).
+
+## Lesson 45 · 2026-12-21 · Trade amendments and cancellations: why they are red flags
+- Module: M4 · Trade lifecycle and systems
+- Taught: amendment (same trade ID) vs cancellation vs cancel and rebook; why red flags (hide a loss, move P&L between days, trader changing alone); MO checks: written reason, second source, audit trail, P&L impact, patterns; example 100,000 bbl swap amended 78.00 -> 77.50 = 50,000 USD P&L (illustrative).
+- Links made: (→ L37), (→ L1) (older), (→ L40), (→ L38).
+- Story: Wednesday week seven, Sam's amendments and cancellations report; Chris's swap booked, amended, cancelled and rebooked in three days.
+- Facts used (read_more only): Société Générale 2008 case (fictitious trades cancelled and replaced before controls).
+- Planted for later: approval of changes after cut-off (module 9, lesson 130), late trades and off-market prices (L46).
+- Words to copy: 228.
+- Learner feedback seen: L37 right/right (L1 to L3, L5 to L10, L12, L14 to L33, L35 to L37 right/right; L4, L11, L13, L34 no feedback). W = 37, N = 44, target = 45: only L45 prepared. No new question (q20261221013835 already handled).

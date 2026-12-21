@@ -1,0 +1,57 @@
+{
+  "number": 45,
+  "date": "2026-12-21",
+  "module": "M4 · Trade lifecycle and systems",
+  "title": "Trade amendments and cancellations: why they are red flags",
+  "minutes": 12,
+  "story": "Wednesday, week seven. Sam opens a report you have never seen: *\"Amendments and cancellations, last 30 days.\"* One line is Chris's swap: booked on Monday, price changed on Tuesday, cancelled and booked again this morning. *\"Maybe it is three honest typing errors. Maybe not. Our job is not to accuse. Our job is to ask why, and to keep the answer.\"*",
+  "objective": "I can explain what amendments and cancellations are, why middle office watches them, and what to check for each one.",
+  "write": [
+    {
+      "heading": "1. Two words",
+      "body": "**Amendment** = a change to a trade already booked: price, volume, date, book. The trade ID stays the same (→ L37).\n**Cancellation** = the trade is removed from the books. A **cancel and rebook** = cancel, then book again with a new ID."
+    },
+    {
+      "heading": "2. Why red flags",
+      "body": "Most amendments are honest errors. But a change after the deal can also hide a loss, move P&L from one day to another, or hide a bad trade. The trader books the trade (→ L1), so a trader who changes it alone is a risk."
+    },
+    {
+      "heading": "3. What middle office checks",
+      "body": "- A **reason** for each change, in writing.\n- A **second source** that agrees with the new terms (→ L40).\n- The **audit trail**: who changed what, and when. The ETRM keeps it (→ L38).\n- The **P&L impact** of the change.\n- **Patterns**: the same trader, late in the day, many times."
+    },
+    {
+      "heading": "4. Example (illustrative)",
+      "body": "A swap of 100,000 bbl. The price is amended from 78.00 to 77.50 USD/bbl. Impact: 100,000 × 0.50 = **50,000 USD** of P&L. No new confirmation? Escalate to Sam."
+    }
+  ],
+  "check": [
+    {
+      "q": "What is the difference between an amendment and a cancel and rebook?",
+      "a": "An amendment changes a booked trade and keeps its trade ID; a cancel and rebook removes the trade and books it again with a new ID."
+    },
+    {
+      "q": "Give three things middle office checks on an amendment.",
+      "a": "Any three of: a written reason, a second source with the new terms, the audit trail (who, what, when), the P&L impact, patterns (same trader, late, many times)."
+    },
+    {
+      "q": "A 200,000 bbl trade is amended from 80.00 to 80.25 USD/bbl. What is the P&L impact?",
+      "a": "200,000 × 0.25 = 50,000 USD (illustrative)."
+    }
+  ],
+  "read_more": "Amendment and cancellation reports are a standard control on trading floors; many desks typically require middle office or a manager to approve changes made after a cut-off time (a case comes back in module 9). Well-known rogue trading cases show why: in the Société Générale case (2008), large hidden positions were covered by fictitious trades that were cancelled and replaced before controls could catch them. A high number of amendments is also a sign of weak trade capture, even when nobody is hiding anything. Late trades and off-market prices come in L46. All numbers are illustrative.",
+  "next": "Next lesson (L46): late trades, off-market prices and other exceptions in the morning list.",
+  "concepts": [
+    "trade amendment",
+    "trade cancellation",
+    "cancel and rebook",
+    "audit trail"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {"lesson": 37, "why": "the trade ID and fields that an amendment changes"},
+    {"lesson": 40, "why": "the second source used to validate the new terms"},
+    {"lesson": 38, "why": "the ETRM keeps the audit trail"},
+    {"lesson": 1, "why": "the trader in the front office books the trade"}
+  ]
+}

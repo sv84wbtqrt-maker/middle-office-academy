@@ -997,7 +997,29 @@
     34
    ],
    "words": 203
+  },
+  {
+   "number": 45,
+   "date": "2026-12-21",
+   "module": "M4 · Trade lifecycle and systems",
+   "title": "Trade amendments and cancellations: why they are red flags",
+   "minutes": 12,
+   "review": false,
+   "concepts": [
+    "trade amendment",
+    "trade cancellation",
+    "cancel and rebook",
+    "audit trail"
+   ],
+   "request_ids": [],
+   "links": [
+    37,
+    40,
+    38,
+    1
+   ],
+   "words": 228
   }
  ],
- "latest": 44
+ "latest": 45
 }
