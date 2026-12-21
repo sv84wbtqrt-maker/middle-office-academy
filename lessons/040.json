@@ -1,0 +1,69 @@
+{
+  "number": 40,
+  "date": "2026-12-21",
+  "module": "M4 · Trade lifecycle and systems",
+  "title": "Trade validation: the morning checks",
+  "minutes": 13,
+  "story": "Friday morning, week six. 7:30 a.m. Sam gives you yesterday's list: 42 new trades and 3 amendments. *\"Before any report goes to the traders, every new trade must be checked. Today you do it, I watch. We do not trust the system and we do not trust the trader: we trust the second source.\"*",
+  "objective": "I can describe the main validation checks on a new trade and the steps when a check fails.",
+  "write": [
+    {
+      "heading": "1. Validation",
+      "body": "**Validation** = middle office checks that each new or changed trade in the ETRM matches the real deal (→ L36). It is done every morning, before the reports (→ L6)."
+    },
+    {
+      "heading": "2. The checks",
+      "body": "- **Against a second source**: broker confirmation, exchange statement, signed ticket.\n- **All fields**: buy/sell, volume, price, dates, counterparty (→ L37).\n- **Right book**: the trade sits in the trader's book.\n- **Price vs market**: is the price close to the market price that day (→ L9)? If not: an **off-market** trade.\n- **Duplicates**: the same deal booked twice."
+    },
+    {
+      "heading": "3. When a check fails",
+      "body": "Ask the trader (by email, so there is a record). The trader or trade support corrects the booking. Middle office checks again. Only then: status **validated**. Open issues go in a log until closed."
+    },
+    {
+      "heading": "4. Why a second source",
+      "body": "The trader booked the trade, so the trader cannot be the only check. This separation is a key control."
+    }
+  ],
+  "check": [
+    {
+      "q": "What is a second source? Give two examples.",
+      "a": "An independent record of the deal: broker confirmation, exchange statement (or a signed ticket)."
+    },
+    {
+      "q": "What is an off-market trade, and why check it?",
+      "a": "A trade at a price far from the market price that day. It can hide an error, a bad deal or a fraud."
+    },
+    {
+      "q": "A check fails. What are the steps?",
+      "a": "Ask the trader in writing, the booking is corrected, middle office checks again, then validates; the issue is logged until closed."
+    }
+  ],
+  "read_more": "Validation methods vary: some desks check every trade, others check by risk (all large or unusual trades, a sample of small ones). Exchange and broker trades are often matched automatically against electronic feeds, and middle office then investigates only the breaks (→ L38). Validation is not confirmation: validation compares the system with the deal inside the company; confirmation (L41) compares our terms with the counterparty's terms. Late trades and off-market prices come back in L46. All numbers are illustrative.",
+  "next": "Next lesson (L41): confirmations, and what happens when our terms and the counterparty's do not match.",
+  "concepts": [
+    "trade validation",
+    "second source",
+    "off-market trade",
+    "segregation of duties"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {
+      "lesson": 36,
+      "why": "validation is the third step of the lifecycle"
+    },
+    {
+      "lesson": 6,
+      "why": "validation comes before the morning reports"
+    },
+    {
+      "lesson": 37,
+      "why": "the fields to check on the ticket"
+    },
+    {
+      "lesson": 9,
+      "why": "the market price of the day from price reporting agencies"
+    }
+  ]
+}

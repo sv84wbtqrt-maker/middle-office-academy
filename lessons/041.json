@@ -1,0 +1,65 @@
+{
+  "number": 41,
+  "date": "2026-12-21",
+  "module": "M4 · Trade lifecycle and systems",
+  "title": "Confirmations: agreeing the terms in writing",
+  "minutes": 12,
+  "story": "Friday afternoon, week six. Lee from the back office shows you two documents side by side: Northbridge's confirmation of a gas trade, and the counterparty's. Same deal, same day. *\"Look at the price. We say 35.20, they say 35.02. One of us typed it wrong. Until we agree, this trade is not confirmed, and a trade that is not confirmed is a risk.\"*",
+  "objective": "I can explain what a confirmation is, why it matters, and how a mismatch is handled.",
+  "write": [
+    {
+      "heading": "1. Confirmation",
+      "body": "A **confirmation** is a written record of the trade terms, exchanged between the two counterparties after the deal (→ L36). Both sides compare and agree. Exchange trades are confirmed through the exchange and the clearing house (→ L18)."
+    },
+    {
+      "heading": "2. Why it matters",
+      "body": "- **Legal**: it is the proof of the deal, under the master agreement (→ L22).\n- **Control**: it is a second source from outside the company (→ L40).\n- **Early**: a mismatch found now is cheaper than a dispute at invoice time."
+    },
+    {
+      "heading": "3. Handling a mismatch",
+      "body": "1. Compare field by field: volume, price, dates, delivery point.\n2. Check our side: trade ticket, trader, recorded call if any.\n3. Contact the counterparty and agree the right terms.\n4. Correct the booking if we were wrong, re-send.\n5. Follow **unconfirmed trades** in an ageing report: the older, the riskier."
+    }
+  ],
+  "check": [
+    {
+      "q": "What is a confirmation?",
+      "a": "A written record of the trade terms exchanged by the two counterparties after the deal, to check they agree."
+    },
+    {
+      "q": "Give two reasons why confirmations matter.",
+      "a": "Legal proof of the deal; an external second source that catches errors early (before invoicing)."
+    },
+    {
+      "q": "What is an ageing report of unconfirmed trades?",
+      "a": "A list of trades not yet confirmed, sorted by how long they have been waiting; old ones get priority."
+    }
+  ],
+  "read_more": "OTC confirmations are typically issued under master agreements such as ISDA (derivatives) or EFET (European gas and power). Many are matched on electronic confirmation platforms instead of paper or email. Regulators expect OTC derivatives to be confirmed within short deadlines (for example under EMIR in Europe), so ageing reports are watched closely. In many companies confirmations are a back office task, with middle office using the results as a control. The 35.20 vs 35.02 example is illustrative.",
+  "next": "Next lesson (L42): review of week six, a trade from capture to confirmation.",
+  "concepts": [
+    "confirmation",
+    "mismatch",
+    "unconfirmed trades ageing",
+    "master agreement"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {
+      "lesson": 36,
+      "why": "confirmation is the fourth step"
+    },
+    {
+      "lesson": 18,
+      "why": "exchange trades confirmed through clearing"
+    },
+    {
+      "lesson": 22,
+      "why": "the contract and its clauses"
+    },
+    {
+      "lesson": 40,
+      "why": "confirmation as an external second source"
+    }
+  ]
+}

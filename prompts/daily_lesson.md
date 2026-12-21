@@ -31,16 +31,20 @@ List the files of `Imports`. Every `lessons/NNN.json` of the repo must exist the
 `lesson_NNN.json`. Upload any missing one (see step 7 for how). This repairs a failed upload of a
 previous day and publishes lesson 1 on the first run.
 
-## 4. Decide how many lessons to prepare (reserve of 2 lessons in advance)
+## 4. Decide how many lessons to prepare (reserve of 7 lessons in advance)
 The learner can do several lessons a day: the web page shows every lesson up to the first one not
 marked written, and keeps the next ones hidden. As soon as they mark the current lesson as written,
-the next one opens immediately. Your job each morning is to keep **2 lessons ready in advance**.
+the next one opens immediately. Your job each morning is to keep **7 lessons ready in advance**.
 - W = the highest lesson number marked written in the snapshot (even if an earlier one is not
   ticked: a lesson ticked late must never stop the reserve). N = `latest` in
-  `memory/lessons_index.json`. Target = W + 3 (the current lesson + 2 in advance).
+  `memory/lessons_index.json`. Target = W + 8 (the current lesson + 7 in advance).
+- **"More lessons please"**: a request whose text starts with `[more lessons]` (sent by the button
+  on the page; a short message like "next lesson please" means the same) is not a topic. If one is
+  not in `handled_requests`: Target = max(W + 8, N + 7), never above W + 15 (validator cap). Add its
+  id to `handled_requests` (it goes in no lesson's `request_ids`) and say in the journal entry.
 - If N >= Target: **no new lesson**. Commit only `memory/progress_snapshot.json` if it changed. End
   with: "Reserve full: lessons up to L<N> are ready."
-- Otherwise prepare lessons N+1, N+2, ... up to Target (at most 3 in one run), one after the other,
+- Otherwise prepare lessons N+1, N+2, ... up to Target (at most 8 in one run), one after the other,
   each one following the previous one (story, `next` line, links). Date them today. For each one, do
   steps 5 to 7.
 - Lessons not visible yet (numbers above W+1) may be rewritten to answer a new question or feedback:

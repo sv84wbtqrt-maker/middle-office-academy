@@ -17,7 +17,8 @@ REQUIRED = {"number": int, "date": str, "module": str, "title": str, "minutes": 
             "objective": str, "write": list, "check": list, "next": str, "concepts": list,
             "review": bool, "request_ids": list}
 OPTIONAL = {"read_more": str, "links": list}
-AHEAD = 2  # lessons prepared in advance, hidden until the previous one is written
+RESERVE = 7  # normal number of lessons kept ready in advance (hidden until the previous one is written)
+AHEAD = 14  # hard cap: the normal reserve + one "more lessons" request (7 more)
 REF = re.compile(r"→\s*L(\d+)")
 
 
@@ -117,7 +118,7 @@ def main(argv=None):
     max_allowed = written + 1 + AHEAD
     if nums and nums[-1] > max_allowed:
         errors.append("lesson %d is too far ahead: the highest lesson written is %d, so the last lesson allowed is %d "
-                      "(the current one + %d in advance)" % (nums[-1], written, max_allowed, AHEAD))
+                      "(the current one + at most %d in advance)" % (nums[-1], written, max_allowed, AHEAD))
     request_ids = {r.get("id") for r in progress.get("requests", [])}
     for _, l in lessons:
         for rid in l["request_ids"]:

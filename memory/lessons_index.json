@@ -820,7 +820,184 @@
     34
    ],
    "words": 255
+  },
+  {
+   "number": 37,
+   "date": "2026-12-21",
+   "module": "M4 · Trade lifecycle and systems",
+   "title": "Trade capture: what a trade ticket contains",
+   "minutes": 12,
+   "review": false,
+   "concepts": [
+    "trade ticket",
+    "trade ID",
+    "trade capture fields"
+   ],
+   "request_ids": [],
+   "links": [
+    36,
+    20,
+    23,
+    22,
+    34
+   ],
+   "words": 193
+  },
+  {
+   "number": 38,
+   "date": "2026-12-21",
+   "module": "M4 · Trade lifecycle and systems",
+   "title": "ETRM systems: one database for the whole trade",
+   "minutes": 12,
+   "review": false,
+   "concepts": [
+    "ETRM",
+    "ETRM modules",
+    "break"
+   ],
+   "request_ids": [],
+   "links": [
+    36,
+    37,
+    13,
+    6
+   ],
+   "words": 178
+  },
+  {
+   "number": 39,
+   "date": "2026-12-21",
+   "module": "M4 · Trade lifecycle and systems",
+   "title": "Static data: the tables behind every trade",
+   "minutes": 12,
+   "review": false,
+   "concepts": [
+    "static data",
+    "reference data",
+    "calendar",
+    "four-eyes principle"
+   ],
+   "request_ids": [],
+   "links": [
+    37,
+    38,
+    4,
+    26
+   ],
+   "words": 190
+  },
+  {
+   "number": 40,
+   "date": "2026-12-21",
+   "module": "M4 · Trade lifecycle and systems",
+   "title": "Trade validation: the morning checks",
+   "minutes": 13,
+   "review": false,
+   "concepts": [
+    "trade validation",
+    "second source",
+    "off-market trade",
+    "segregation of duties"
+   ],
+   "request_ids": [],
+   "links": [
+    36,
+    6,
+    37,
+    9
+   ],
+   "words": 189
+  },
+  {
+   "number": 41,
+   "date": "2026-12-21",
+   "module": "M4 · Trade lifecycle and systems",
+   "title": "Confirmations: agreeing the terms in writing",
+   "minutes": 12,
+   "review": false,
+   "concepts": [
+    "confirmation",
+    "mismatch",
+    "unconfirmed trades ageing",
+    "master agreement"
+   ],
+   "request_ids": [],
+   "links": [
+    36,
+    18,
+    22,
+    40
+   ],
+   "words": 168
+  },
+  {
+   "number": 42,
+   "date": "2026-12-21",
+   "module": "M4 · Trade lifecycle and systems",
+   "title": "Review: your sixth week, from ticket to confirmation",
+   "minutes": 12,
+   "review": true,
+   "concepts": [
+    "review"
+   ],
+   "request_ids": [],
+   "links": [
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    20
+   ],
+   "words": 191
+  },
+  {
+   "number": 43,
+   "date": "2026-12-21",
+   "module": "M4 · Trade lifecycle and systems",
+   "title": "Scheduling and nominations: making the energy move",
+   "minutes": 12,
+   "review": false,
+   "concepts": [
+    "scheduling",
+    "nomination",
+    "imbalance",
+    "laycan",
+    "actual volume"
+   ],
+   "request_ids": [],
+   "links": [
+    36,
+    10,
+    19,
+    26
+   ],
+   "words": 192
+  },
+  {
+   "number": 44,
+   "date": "2026-12-21",
+   "module": "M4 · Trade lifecycle and systems",
+   "title": "Invoicing, settlement and payment netting",
+   "minutes": 13,
+   "review": false,
+   "concepts": [
+    "invoice",
+    "settlement",
+    "payment netting",
+    "netting agreement"
+   ],
+   "request_ids": [],
+   "links": [
+    43,
+    26,
+    36,
+    41,
+    34
+   ],
+   "words": 203
   }
  ],
- "latest": 36
+ "latest": 44
 }

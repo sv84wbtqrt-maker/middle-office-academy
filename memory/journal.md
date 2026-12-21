@@ -337,3 +337,62 @@ department of TotalEnergies. Long-term course, 15 minutes of handwriting per day
 - Planted for later: trade ticket (L37), ETRM (L38), validation (L40), confirmations (L41), invoicing and settlement (L44), NS-01 full lifecycle (L48).
 - Words to copy: 255.
 - Learner feedback seen: L1 to L3, L5 to L10, L12, L14 to L33 right/right; L4, L11, L13 written without feedback. W = 33, target = 36, N = 35, so only L36 prepared. No questions in the Sheet.
+
+## Note · 2026-12-21 · Reserve raised from 2 to 7 lessons, "More lessons please" button
+- The learner finished L36 on 2026-12-19 and wrote "next lesson peals" (request q20261221013835) on 2026-12-20: they do several lessons a day and the reserve of 2 was always empty.
+- New rule (learner's choice): keep 7 lessons ready in advance (target = W + 8). A new button on the page sends a request starting with `[more lessons]`; the next run then prepares 7 more (hard cap W + 15, checked by the validator). Request q20261221013835 treated as a "more lessons" request: added to handled_requests, in no lesson's request_ids.
+- W = 36, N = 36, target = 44: L37 to L44 prepared in one session (by hand, outside the scheduled task).
+
+## Lesson 37 · 2026-12-21 · Trade capture: what a trade ticket contains
+- Module: M4 · Trade lifecycle and systems
+- Taught: trade ticket = record of the deal with a unique trade ID, created at capture; main fields with NS-01 example (trade date, trader, book, counterparty, buy/sell, product, volume ±5%, price, pricing period, delivery terms FOB, payment terms); fields → position, P&L, invoice, credit risk; sign error = twice the volume (1,224,000 bbl, illustrative).
+- Links made: (→ L36), (→ L20), (→ L23), (→ L22), (→ L34).
+- Story: Tuesday week six, Chris's new deal appears as a line in the system.
+- Words to copy: 193.
+
+## Lesson 38 · 2026-12-21 · ETRM systems: one database for the whole trade
+- Taught: ETRM definition; examples of market products (Endur, Allegro, RightAngle), no claim on any real company's system; modules (deal capture, market data, position and risk, valuation and P&L, logistics, settlement); MO inside: checks trades, curves, end-of-day valuation, reports, breaks; break defined.
+- Links made: (→ L36), (→ L37), (→ L13), (→ L6) (older).
+- Story: Wednesday week six, first login to "the system".
+- Words to copy: 178.
+
+## Lesson 39 · 2026-12-21 · Static data: the tables behind every trade
+- Taught: static/reference data; five examples (counterparties, books, products/indexes, curves, calendars); one static error makes every trade wrong (missing holiday changes pricing period average); four-eyes control.
+- Links made: (→ L37), (→ L38), (→ L4) (older), (→ L26).
+- Story: Thursday week six, a new refiner counterparty does not exist in the system.
+- Planted for later: KYC and credit approval (module 7).
+- Words to copy: 190.
+
+## Lesson 40 · 2026-12-21 · Trade validation: the morning checks
+- Taught: validation definition; checks (second source, all fields, right book, price vs market / off-market, duplicates); failed check steps (ask trader in writing, correct, re-check, validated, issue log); second source = segregation of duties.
+- Links made: (→ L36), (→ L6), (→ L37), (→ L9) (older).
+- Story: Friday 7:30 a.m. week six, 42 new trades and 3 amendments (illustrative).
+- Planted for later: late trades and off-market prices (L46), amendments (L45).
+- Words to copy: 189.
+
+## Lesson 41 · 2026-12-21 · Confirmations: agreeing the terms in writing
+- Taught: confirmation definition; exchange trades via clearing; why (legal proof, external second source, early); mismatch handling in five steps; unconfirmed trades ageing report.
+- Links made: (→ L36), (→ L18) (older), (→ L22), (→ L40).
+- Story: Friday afternoon week six, Lee shows a price mismatch 35.20 vs 35.02 (illustrative).
+- Facts used (read_more only): ISDA, EFET, electronic confirmation platforms, EMIR confirmation deadlines.
+- Words to copy: 168.
+
+## Lesson 42 · 2026-12-21 · Review: your sixth week, from ticket to confirmation
+- Module: M4 (review, no new concept)
+- Taught: recap L36-L41 in six lines; mini case TTF-Q1 booked 100 MWh/day instead of 1,000: 9,000 vs 90,000 MWh, position too small by 81,000 MWh, caught at validation by broker confirmation (illustrative).
+- Links made: (→ L36) to (→ L41), (→ L20).
+- Words to copy: 191.
+
+## Lesson 43 · 2026-12-21 · Scheduling and nominations: making the energy move
+- Taught: scheduling and nomination; gas nominated to the TSO typically day-ahead, imbalance charge; oil: ship nomination and laycan, demurrage; MO checks actual volumes in the ETRM (612,000 vs 600,000 bbl).
+- Links made: (→ L36), (→ L10) (older), (→ L19), (→ L26).
+- Story: Monday week seven, Dana nominates gas to the grid operator at 1 p.m.
+- Words to copy: 192.
+
+## Lesson 44 · 2026-12-21 · Invoicing, settlement and payment netting
+- Taught: invoice = actual volume × final price (NS-01 48,042,000 USD, illustrative); settlement and closing; payment netting with netting agreement (owe 5m, owed 3m, pay 2m, illustrative); payment netting vs position netting (L34 promise kept).
+- Links made: (→ L43), (→ L26), (→ L36), (→ L41), (→ L34).
+- Story: Tuesday week seven, Lee prints the NS-01 invoice.
+- Planted for later: letters of credit and close-out netting (module 7), amendments (L45).
+- Words to copy: 203.
+- Learner feedback seen: L1 to L3, L5 to L10, L12, L14 to L33, L35, L36 right/right; L4, L11, L13, L34 written without feedback. W = 36, target = 44 (new reserve of 7).

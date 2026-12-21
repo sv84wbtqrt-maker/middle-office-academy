@@ -1,0 +1,70 @@
+{
+  "number": 43,
+  "date": "2026-12-21",
+  "module": "M4 · Trade lifecycle and systems",
+  "title": "Scheduling and nominations: making the energy move",
+  "minutes": 12,
+  "story": "Monday, week seven. Dana is on the phone at 1 p.m., not with a trader but with the gas transmission operator. *\"Tomorrow I deliver 1,000 MWh at TTF. If I don't tell the grid before the deadline, the gas doesn't move, and I pay a penalty.\"* Sam whispers: *\"This is the delivery step. The trade is done, now the molecules must follow.\"*",
+  "objective": "I can explain what a nomination is, give examples for gas and oil, and say why middle office cares about actual volumes.",
+  "write": [
+    {
+      "heading": "1. Scheduling and nominations",
+      "body": "**Scheduling** = planning the physical flows of the traded volumes (the delivery step → L36). A **nomination** = a message telling the operator of a pipeline, grid or terminal how much will flow, where and when."
+    },
+    {
+      "heading": "2. Gas",
+      "body": "Gas is nominated to the grid operator (TSO), typically the day before delivery, for each hub (→ L10). If what flows is different from what was nominated, the company is in **imbalance** and pays an imbalance charge."
+    },
+    {
+      "heading": "3. Oil",
+      "body": "For a cargo, the buyer nominates the ship and the seller gives a **laycan**: the window of days when the ship must arrive to load. A ship that waits too long creates **demurrage** (→ L19)."
+    },
+    {
+      "heading": "4. Why middle office cares",
+      "body": "The trade says 600,000 bbl, the B/L says 612,000 bbl (→ L26). The P&L and the invoice must use the **actual volume**, not the traded one. Middle office checks that the ETRM is updated with actuals."
+    }
+  ],
+  "check": [
+    {
+      "q": "What is a nomination?",
+      "a": "A message to the operator of a pipeline, grid or terminal saying how much will flow, where and when."
+    },
+    {
+      "q": "What is an imbalance in gas?",
+      "a": "A difference between what was nominated and what really flowed; it is charged by the grid operator."
+    },
+    {
+      "q": "Why must the ETRM use actual volumes after delivery?",
+      "a": "Because the P&L, the position and the invoice depend on what was really delivered, not on the traded volume."
+    }
+  ],
+  "read_more": "Deadlines and rules are set by each grid operator and can be within the day as well as day-ahead; power has similar schedules sent to the grid operator. In oil, the laycan is usually a few days wide and narrows as loading approaches, and 'scheduler' or 'operator' is a common job in operations teams. In many companies scheduling sits in operations (back office), not in middle office. All numbers are illustrative.",
+  "next": "Next lesson (L44): invoicing, settlement and netting agreements, the last step from deal to cash.",
+  "concepts": [
+    "scheduling",
+    "nomination",
+    "imbalance",
+    "laycan",
+    "actual volume"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {
+      "lesson": 36,
+      "why": "delivery is the fifth step"
+    },
+    {
+      "lesson": 10,
+      "why": "gas hubs such as TTF"
+    },
+    {
+      "lesson": 19,
+      "why": "demurrage when a ship waits"
+    },
+    {
+      "lesson": 26,
+      "why": "the B/L gives the actual loaded volume"
+    }
+  ]
+}

@@ -200,10 +200,20 @@ textarea { min-height: 100px; }
     all.forEach(function (l) { if (lessonStatus(l.number) === 'written') maxWritten = Math.max(maxWritten, l.number); });
     var visible = all.filter(function (l) { return l.number <= maxWritten + 1; });
     S.reserve = all.length - visible.length;
+    // A "More lessons please" request is pending if sent after the newest lesson was prepared.
+    var newest = all.length ? all[all.length - 1].date : '';
+    S.morePending = (d.requests || []).some(function (r) { return isMore(r) && String(r.at || '').slice(0, 10) >= newest; });
     S.index = { lessons: visible, latest: visible.length ? visible[visible.length - 1].number : 0 };
     S.cache = {};
     visible.forEach(function (l) { S.cache[l.number] = l; });
     updateProgressBar();
+  }
+  var MORE = '[more lessons]';
+  function isMore(r) { return String(r.text || '').toLowerCase().indexOf(MORE) === 0; }
+  function moreBlock() {
+    if (S.morePending) return '<div class="row"><span class="muted">✓ "More lessons" request sent: the teacher prepares 7 more lessons tomorrow morning.</span></div>';
+    return '<div class="row"><button class="big" data-more="1">＋ More lessons please</button></div>' +
+      '<div class="row"><span class="muted">The teacher prepares 7 more lessons on the next morning run.</span></div>';
   }
   function post(fn) {
     var args = Array.prototype.slice.call(arguments);
@@ -280,13 +290,15 @@ textarea { min-height: 100px; }
         h += '<div class="status ok">✓ Written.</div>';
         h += '<div class="row"><a class="btn primary big" href="#/lesson/' + next.number + '">Next lesson: L' + next.number + ' · ' + esc(next.title) + ' →</a></div>';
       } else {
-        h += '<div class="status ok">✓ Written. Your next lesson arrives tomorrow morning (the lessons prepared in advance are all done: well done!).</div>';
+        h += '<div class="status ok">✓ Written. You have done all the lessons prepared in advance: well done! New ones arrive every morning.</div>';
+        h += moreBlock();
       }
       h += '<div class="row"><button data-status="not_written">Undo: I haven\'t written it</button></div>';
     } else {
       var canGo = latest && S.reserve > 0;
       h += '<div class="status warn">' + (latest ? 'Not written yet. ' + (canGo ? S.reserve + ' lesson' + (S.reserve > 1 ? 's' : '') + ' ready in advance: the next one opens as soon as you click below.' : 'The next lesson arrives the next morning.') : 'Not marked as written.') + '</div>';
       h += '<div class="row"><button class="primary big" data-status="written">' + (canGo ? '✓ I have written it · next lesson →' : '✓ I have written this lesson') + '</button></div>';
+      if (latest && S.reserve <= 2) h += moreBlock();
     }
     h += '<div class="row"><span class="muted">Difficulty:</span>' +
       chip('difficulty', 'too_easy', 'Too easy', fb) + chip('difficulty', 'right', 'Just right', fb) + chip('difficulty', 'too_hard', 'Too hard', fb) + '</div>';
@@ -304,6 +316,15 @@ textarea { min-height: 100px; }
       b.addEventListener('click', function () {
         var q = document.getElementById('q' + b.getAttribute('data-reveal'));
         q.classList.toggle('open'); b.textContent = q.classList.contains('open') ? 'Hide answer' : 'Show answer';
+      });
+    });
+    app.querySelectorAll('[data-more]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        b.disabled = true;
+        post('askQuestion', MORE + ' Please prepare more lessons.', null).then(function () {
+          toast('Sent! 7 more lessons tomorrow morning.');
+          renderLesson(l.number);
+        }).catch(function () { b.disabled = false; });
       });
     });
     app.querySelectorAll('[data-status]').forEach(function (b) {
@@ -362,7 +383,7 @@ textarea { min-height: 100px; }
     h += '<h2>Your questions</h2>';
     if (!reqs.length) h += '<p class="muted">No question yet.</p>';
     else h += '<ul class="list">' + reqs.map(function (r) {
-      return '<li><span class="num">' + esc((r.at || '').slice(5, 10)) + '</span><span style="flex:1">' + esc(r.text) + '</span>' + (answered[r.id] ? '<a class="badge ok" href="#/lesson/' + answered[r.id] + '">lesson ' + answered[r.id] + '</a>' : '<span class="badge todo">sent</span>') + '</li>';
+      return '<li><span class="num">' + esc((r.at || '').slice(5, 10)) + '</span><span style="flex:1">' + (isMore(r) ? '<em>More lessons request</em>' : esc(r.text)) + '</span>' + (answered[r.id] ? '<a class="badge ok" href="#/lesson/' + answered[r.id] + '">lesson ' + answered[r.id] + '</a>' : '<span class="badge todo">sent</span>') + '</li>';
     }).join('') + '</ul>';
     app.innerHTML = h;
     document.getElementById('askSend').addEventListener('click', function () {

@@ -1,0 +1,68 @@
+{
+  "number": 37,
+  "date": "2026-12-21",
+  "module": "M4 · Trade lifecycle and systems",
+  "title": "Trade capture: what a trade ticket contains",
+  "minutes": 12,
+  "story": "Tuesday, week six. Chris has just agreed a new deal on the phone. Two minutes later a new line appears in the trading system. Sam turns your screen towards you: *\"This line is the trade ticket. From now on, everybody at Northbridge works from it: risk, confirmations, invoices. If one field is wrong, every team downstream is wrong too. So you must know every field by heart.\"*",
+  "objective": "I can list the main fields of a trade ticket and explain why one wrong field travels down the whole lifecycle.",
+  "write": [
+    {
+      "heading": "1. The trade ticket",
+      "body": "A **trade ticket** is the record of a deal in the trading system. It is created at **capture**, the second step of the lifecycle (→ L36). Each trade gets a unique **trade ID**."
+    },
+    {
+      "heading": "2. The main fields",
+      "body": "| Field | NS-01 example (→ L20) |\n|---|---|\n| Trade date, trader, book | trade day, Chris, crude book |\n| Counterparty | the seller |\n| Buy or sell | buy |\n| Product, volume | North Sea crude, 600,000 bbl ±5% |\n| Price | Dated Brent + 0.50 USD/bbl |\n| Pricing period | 5 days around the B/L |\n| Delivery terms | FOB North Sea (→ L23) |\n| Payment terms | from the contract (→ L22) |"
+    },
+    {
+      "heading": "3. Why each field matters",
+      "body": "Buy/sell and volume make the **position**. Price and pricing period make the **P&L**. Counterparty and payment terms make the **invoice** and the **credit risk**. A wrong sign (buy booked as sell) moves the net position by twice the volume (→ L34)."
+    }
+  ],
+  "check": [
+    {
+      "q": "What is a trade ticket, and when is it created?",
+      "a": "The record of a deal in the trading system, with a unique trade ID. It is created at capture, just after the deal."
+    },
+    {
+      "q": "Name four fields of a trade ticket.",
+      "a": "For example: counterparty, buy or sell, volume, price (also trade date, book, pricing period, delivery and payment terms)."
+    },
+    {
+      "q": "NS-01 is booked as a sell instead of a buy. By how much is the net position wrong?",
+      "a": "By twice the volume: +612,000 bbl becomes −612,000 bbl, an error of 1,224,000 bbl (illustrative)."
+    }
+  ],
+  "read_more": "Ticket fields vary by product and by system. A power trade adds delivery hours (baseload or peakload); a gas trade adds the hub and a daily volume; an option adds strike, premium, call or put and expiry (→ L29). Many trades are also captured automatically: exchange trades and broker trades often arrive by electronic feed, and only some deals are typed by hand. Who captures the trade (the trader, a trade support team or middle office) depends on the company. Northbridge and its tickets are fictional; the NS-01 numbers are illustrative.",
+  "next": "Next lesson (L38): the trading system itself, ETRM, and what middle office does inside it.",
+  "concepts": [
+    "trade ticket",
+    "trade ID",
+    "trade capture fields"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {
+      "lesson": 36,
+      "why": "capture is the second step of the lifecycle"
+    },
+    {
+      "lesson": 20,
+      "why": "the NS-01 trade ticket"
+    },
+    {
+      "lesson": 23,
+      "why": "FOB delivery terms"
+    },
+    {
+      "lesson": 22,
+      "why": "payment terms in the contract"
+    },
+    {
+      "lesson": 34,
+      "why": "a sign error moves the net position by twice the volume"
+    }
+  ]
+}

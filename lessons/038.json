@@ -1,0 +1,64 @@
+{
+  "number": 38,
+  "date": "2026-12-21",
+  "module": "M4 · Trade lifecycle and systems",
+  "title": "ETRM systems: one database for the whole trade",
+  "minutes": 12,
+  "story": "Wednesday, week six. Sam logs you into the trading system for the first time. Many tabs: deals, positions, curves, P&L, invoices. *\"Traders call it 'the system'. The industry calls it an ETRM. Every trade lives here from capture to cash. Middle office does not own it, but we are the people who know it best, because every morning we check what it says.\"*",
+  "objective": "I can say what an ETRM system is, name its main modules, and explain what middle office does inside it.",
+  "write": [
+    {
+      "heading": "1. What an ETRM is",
+      "body": "**ETRM** = Energy Trading and Risk Management system. It is one database where each trade lives for its whole life (→ L36): capture, valuation, risk, delivery, invoice. Examples of products sold on the market: Endur, Allegro, RightAngle. Each company uses its own system or mix."
+    },
+    {
+      "heading": "2. The main modules",
+      "body": "- **Deal capture**: the trade tickets (→ L37).\n- **Market data**: prices and forward curves (→ L13).\n- **Position and risk**: net positions by bucket.\n- **Valuation and P&L**: every day, at end of day.\n- **Logistics**: ships, pipelines, nominations.\n- **Settlement**: confirmations, invoices, payments."
+    },
+    {
+      "heading": "3. What middle office does inside",
+      "body": "Checks new and changed trades. Checks that curves are complete and correct. Runs or checks the end-of-day valuation. Explains the P&L and the position in the morning reports (→ L6). Investigates breaks: a **break** is a difference between two sources that should agree."
+    }
+  ],
+  "check": [
+    {
+      "q": "What does ETRM stand for, and why is it 'one database'?",
+      "a": "Energy Trading and Risk Management. Each trade lives in it for its whole life, from capture to cash, so all teams use the same data."
+    },
+    {
+      "q": "Name four modules of an ETRM.",
+      "a": "Deal capture, market data (curves), position and risk, valuation and P&L (also logistics, settlement)."
+    },
+    {
+      "q": "What is a break?",
+      "a": "A difference between two sources that should agree, for example the system and a broker statement."
+    }
+  ],
+  "read_more": "Endur (today sold by ION, formerly Openlink), Allegro (also ION) and RightAngle are well-known ETRM products; there are many others, and large companies often add their own tools around them. This lesson does not say which system any real company uses. In practice a lot of middle office work also happens in Excel and reporting tools that read data from the ETRM (module 10). Northbridge is fictional.",
+  "next": "Next lesson (L39): static data, the reference tables the ETRM cannot work without.",
+  "concepts": [
+    "ETRM",
+    "ETRM modules",
+    "break"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {
+      "lesson": 36,
+      "why": "the trade lives in the ETRM for its whole life"
+    },
+    {
+      "lesson": 37,
+      "why": "deal capture module holds the trade tickets"
+    },
+    {
+      "lesson": 13,
+      "why": "forward curves in the market data module"
+    },
+    {
+      "lesson": 6,
+      "why": "middle office morning reports come from the ETRM"
+    }
+  ]
+}

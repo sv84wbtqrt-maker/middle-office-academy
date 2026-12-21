@@ -1,0 +1,69 @@
+{
+  "number": 39,
+  "date": "2026-12-21",
+  "module": "M4 · Trade lifecycle and systems",
+  "title": "Static data: the tables behind every trade",
+  "minutes": 12,
+  "story": "Thursday, week six. A new counterparty, a small refiner, wants to buy a cargo from Chris. Chris tries to book the deal, but the system refuses: the counterparty does not exist yet. Sam smiles: *\"Good. That is the system protecting us. Before the first trade, someone must create the counterparty, its limits and its agreements. We call these tables static data, and a wrong line here makes thousands of trades wrong.\"*",
+  "objective": "I can explain what static (reference) data is, give five examples, and say why one wrong line is dangerous.",
+  "write": [
+    {
+      "heading": "1. Definition",
+      "body": "**Static data** (or reference data) = the tables that trades use but that change rarely. A trade ticket (→ L37) does not type them again: it picks them from a list in the ETRM (→ L38)."
+    },
+    {
+      "heading": "2. Five examples",
+      "body": "- **Counterparties**: legal name, credit limit, master agreement.\n- **Books**: where each trade belongs (trader, desk).\n- **Products and indexes**: Dated Brent, TTF, units (→ L4).\n- **Curves**: which forward curve values which product.\n- **Calendars**: working days and holidays of each market."
+    },
+    {
+      "heading": "3. Why one wrong line is dangerous",
+      "body": "One trade error makes one trade wrong. One static data error makes **every trade** that uses it wrong. Example: a holiday missing in a calendar changes the 5 quoted days of a pricing period (→ L26), so every cargo priced on that index gets a wrong average price."
+    },
+    {
+      "heading": "4. Control",
+      "body": "Changes to static data are typically requested by one person and approved by another (**four-eyes**), and logged."
+    }
+  ],
+  "check": [
+    {
+      "q": "What is static data? Give three examples.",
+      "a": "Reference tables used by trades that change rarely, e.g. counterparties, books, calendars (also products, curves)."
+    },
+    {
+      "q": "Why is a static data error worse than a trade error?",
+      "a": "It makes every trade that uses that line wrong, not just one trade."
+    },
+    {
+      "q": "What is the four-eyes principle?",
+      "a": "One person makes or requests a change, a second person checks and approves it."
+    }
+  ],
+  "read_more": "In many companies a dedicated team owns static data (sometimes in middle office, sometimes in operations or a data team), and counterparty creation also needs checks such as 'know your customer' (KYC) and credit approval before the first trade (module 7). The word 'static' is a little misleading: the data changes, but rarely compared with trades and prices. Market prices themselves are usually called market data, not static data. Northbridge is fictional.",
+  "next": "Next lesson (L40): trade validation, the checks middle office runs every morning.",
+  "concepts": [
+    "static data",
+    "reference data",
+    "calendar",
+    "four-eyes principle"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {
+      "lesson": 37,
+      "why": "the ticket picks its fields from static data"
+    },
+    {
+      "lesson": 38,
+      "why": "static data tables live in the ETRM"
+    },
+    {
+      "lesson": 4,
+      "why": "products and units"
+    },
+    {
+      "lesson": 26,
+      "why": "quoted days of a pricing period depend on the calendar"
+    }
+  ]
+}

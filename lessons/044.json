@@ -1,0 +1,73 @@
+{
+  "number": 44,
+  "date": "2026-12-21",
+  "module": "M4 · Trade lifecycle and systems",
+  "title": "Invoicing, settlement and payment netting",
+  "minutes": 13,
+  "story": "Tuesday, week seven. Lee prints the NS-01 invoice and puts it on your desk next to the bill of lading. *\"Last step of the road. We send the invoice, the counterparty pays, the trade is closed. But look at this other file: we also owe this same company money on a swap. Do we pay them and wait for them to pay us? No. We net.\"*",
+  "objective": "I can explain how an invoice is built, what settlement means, and the difference between payment netting and position netting.",
+  "write": [
+    {
+      "heading": "1. Invoice",
+      "body": "The invoice uses the **actual volume** (→ L43) and the **final price** after the pricing period. NS-01 (→ L26): 612,000 bbl × 78.50 USD/bbl = **48,042,000 USD** (illustrative). The payment date comes from the contract."
+    },
+    {
+      "heading": "2. Settlement",
+      "body": "**Settlement** = the cash is paid on the due date. Back office checks that the right amount arrived. Then the trade is closed (→ L36). Late or wrong payment: an investigation, sometimes a dispute."
+    },
+    {
+      "heading": "3. Payment netting",
+      "body": "Two companies that owe each other on the same day pay only the **difference**. Example: we owe 5,000,000 USD, they owe us 3,000,000 USD: we pay **2,000,000 USD**. It needs a signed **netting agreement** (often inside the master agreement → L41). It reduces cash moved and credit risk."
+    },
+    {
+      "heading": "4. Not the same as position netting",
+      "body": "**Position netting** adds signed volumes to see price risk (→ L34). **Payment netting** adds cash flows to pay less."
+    }
+  ],
+  "check": [
+    {
+      "q": "Which volume and which price does the NS-01 invoice use?",
+      "a": "The actual loaded volume (612,000 bbl, from the B/L) and the final price after the pricing period (78.50 USD/bbl): 48,042,000 USD, illustrative."
+    },
+    {
+      "q": "We owe a counterparty 4 million, they owe us 6 million on the same day, with a netting agreement. What happens?",
+      "a": "They pay us 2 million; nothing else is paid."
+    },
+    {
+      "q": "What is the difference between payment netting and position netting?",
+      "a": "Payment netting reduces the cash paid; position netting adds volumes to measure price risk."
+    }
+  ],
+  "read_more": "Payment terms vary: for crude cargoes, payment is often due a set number of days after the bill of lading date, sometimes with a letter of credit from a bank (module 7). Netting works only if the agreement is valid in the countries involved, which is why legal teams check it; close-out netting, used when a counterparty defaults, is a related idea seen in module 7. Exchange trades settle through the clearing house instead (→ L24). All numbers are illustrative.",
+  "next": "Next lesson (L45): trade amendments and cancellations, and why middle office sees them as red flags.",
+  "concepts": [
+    "invoice",
+    "settlement",
+    "payment netting",
+    "netting agreement"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {
+      "lesson": 43,
+      "why": "the invoice uses actual volumes"
+    },
+    {
+      "lesson": 26,
+      "why": "NS-01 final price and B/L volume"
+    },
+    {
+      "lesson": 36,
+      "why": "settlement closes the trade"
+    },
+    {
+      "lesson": 41,
+      "why": "netting agreement inside the master agreement"
+    },
+    {
+      "lesson": 34,
+      "why": "position netting is different"
+    }
+  ]
+}

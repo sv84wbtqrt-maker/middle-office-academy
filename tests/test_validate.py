@@ -40,10 +40,10 @@ class ValidatorTest(unittest.TestCase):
     def test_first_lesson_within_budget(self):
         self.assertTrue(140 <= copied_words(BASE) <= 320)
 
-    def test_at_most_two_lessons_in_advance(self):
-        ls = [self.lesson(i, "2026-11-02") for i in range(1, 5)]
-        self.assertEqual(self.run_case(ls[:3]), 0)          # current + 2 in advance
-        self.assertEqual(self.run_case(ls), 1)              # 3 in advance: refused
+    def test_at_most_fourteen_lessons_in_advance(self):
+        ls = [self.lesson(i, "2026-11-02") for i in range(1, 17)]
+        self.assertEqual(self.run_case(ls[:15]), 0)         # current + 14 in advance (7 + a "more" request)
+        self.assertEqual(self.run_case(ls), 1)              # 15 in advance: refused
         ok = {"lessons": {"1": {"status": "written"}}, "requests": []}
         self.assertEqual(self.run_case(ls, ok), 0)
 

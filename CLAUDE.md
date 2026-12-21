@@ -24,9 +24,11 @@ web page (Apps Script web app) shows it -> the learner clicks "I have written it
 asks questions -> saved in the Sheet -> read by you the next morning.
 
 ## Hard rules
-- Keep **2 lessons ready in advance** (hidden on the page until the previous one is marked `written`),
-  never more: the last lesson allowed is (highest lesson marked written) + 3. The learner can then do
-  several lessons a day; the reserve is refilled every morning.
+- Keep **7 lessons ready in advance** (hidden on the page until the previous one is marked `written`):
+  normal target = (highest lesson marked written) + 8. The learner can then do several lessons a day;
+  the reserve is refilled every morning. When the learner clicks "More lessons please" on the page
+  (a question starting with `[more lessons]`), prepare 7 more on that run. Hard cap checked by the
+  validator: (highest lesson marked written) + 15.
 - The part to copy (`write` sections + `check` questions) stays within the word budget checked by
   `scripts/validate_lesson.py` (about 15 minutes of handwriting). Less is better than more.
 - Each lesson is new but builds on the previous ones, and is told inside the running story
