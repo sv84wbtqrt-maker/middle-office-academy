@@ -406,3 +406,21 @@ department of TotalEnergies. Long-term course, 15 minutes of handwriting per day
 - Planted for later: approval of changes after cut-off (module 9, lesson 130), late trades and off-market prices (L46).
 - Words to copy: 228.
 - Learner feedback seen: L37 right/right (L1 to L3, L5 to L10, L12, L14 to L33, L35 to L37 right/right; L4, L11, L13, L34 no feedback). W = 37, N = 44, target = 45: only L45 prepared. No new question (q20261221013835 already handled).
+
+## Lesson 46 · 2026-12-22 · Late trades, off-market prices and other exceptions
+- Module: M4 · Trade lifecycle and systems
+- Taught: exception = trade that fails a morning check; late trade (booked after the cut-off, last night's position and P&L wrong); off-market price example 40,000 bbl at 79.50 vs market 78.00 = -60,000 USD day-one P&L (illustrative), possible reasons; priority: biggest effect, oldest, repeated; issue log.
+- Links made: (→ L40), (→ L16) (older), (→ L45).
+- Story: Thursday morning week seven, 38 trades, 3 red (illustrative); Chris's swap from L45 closed with a written reason and a new confirmation.
+- Planted for later: end-of-day cut-off (L47), position limits (M6), amendment after cut-off (L130).
+- Words to copy: 235.
+
+## Lesson 47 · 2026-12-22 · End of day: the timeline of a trading day
+- Module: M4 · Trade lifecycle and systems
+- Taught: EOD process; illustrative timeline (17:30 cut-off, 19:30 settlement prices, 20:30 curves, 22:00 batch, 07:30 checks, reports by 9:00); chain of dependencies, stale price, failed batch; MO checks and early warning to report users.
+- Links made: (→ L6) (older), (→ L46), (→ L24) (older), (→ L13) (older).
+- Story: Thursday evening week seven, first evening shift, Dana still booking at 5:25 p.m.
+- Facts used (read_more only): ICE Brent daily settlement = weighted average of trades in the two-minute period from 19:28 London time (ICE contract specification, checked by web search).
+- Planted for later: NS-01 full lifecycle (L48, Friday week seven), P&L from the batch (M5), curve building and IPV (M6).
+- Words to copy: 207.
+- Learner feedback seen: L38 and L39 right/right (all rated lessons right/right; L4, L11, L13, L34 no feedback). W = 39, N = 45, target = 47: L46 and L47 prepared. No new question.

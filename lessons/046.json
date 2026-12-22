@@ -1,0 +1,67 @@
+{
+  "number": 46,
+  "date": "2026-12-22",
+  "module": "M4 · Trade lifecycle and systems",
+  "title": "Late trades, off-market prices and other exceptions",
+  "minutes": 12,
+  "story": "Thursday, week seven, 7:45 a.m. The morning list has 38 trades (illustrative). 35 are green, 3 are red. Chris's swap from yesterday now has a written reason and a new confirmation: closed. Sam points at the red lines: *\"Green lines take five minutes. Red lines are the job. Do not start with the first one on the list. Start with the one that can hurt us most.\"*",
+  "objective": "I can explain what an exception is, handle a late trade and an off-market price, and decide which exception to treat first.",
+  "write": [
+    {
+      "heading": "1. Exception",
+      "body": "An **exception** is a trade that fails a morning check (→ L40). Middle office works on the exceptions first, not on the trades that are fine."
+    },
+    {
+      "heading": "2. Late trade",
+      "body": "A **late trade** is a deal done today but booked after the **cut-off** (the last booking time of the day), often the next morning.\nProblem: last night's position and P&L were wrong, because the trade was missing.\nCheck: the real time of the deal (broker message, recorded call), and the reason for the delay."
+    },
+    {
+      "heading": "3. Off-market price",
+      "body": "An **off-market price** is far from the market price at the time of the deal.\nExample (illustrative): Chris buys 40,000 bbl at 79.50 USD/bbl. The market was 78.00.\nDay-one P&L = (78.00 − 79.50) × 40,000 = **−60,000 USD**.\nPossible reasons: typing error, wrong unit, another quality or delivery place (→ L16), an old deal booked late, or a favour to a counterparty."
+    },
+    {
+      "heading": "4. Which one first?",
+      "body": "1. Biggest effect on P&L or position.\n2. Oldest.\n3. Repeated: same trader, same problem (→ L45).\nWrite each one in the issue log: owner, reason, date closed."
+    }
+  ],
+  "check": [
+    {
+      "q": "Why is a late trade a problem, even if its price is correct?",
+      "a": "Because it was missing from last night's book: the position and the P&L reported were wrong, and a limit could have been passed without anybody seeing it."
+    },
+    {
+      "q": "We buy 20,000 bbl at 81.00 USD/bbl; the market is 80.00. What is the day-one P&L?",
+      "a": "(80.00 − 81.00) × 20,000 = −20,000 USD (illustrative)."
+    },
+    {
+      "q": "Give two honest reasons for an off-market price.",
+      "a": "Any two of: a typing error, a wrong unit, another quality or delivery place, an old deal booked late."
+    }
+  ],
+  "read_more": "Desks typically set a tolerance around the market price for each product: inside it, the trade passes; outside it, it becomes an exception. The tolerance is wider for products that trade rarely, because their market price is less certain. An off-market price is not always wrong: some deals include a service, a credit cost or a special delivery term in the price. But it needs an explanation in writing, because an off-market deal can also move profit from one company, or one period, to another. Position limits come back in module 6. All numbers are illustrative.",
+  "next": "Next lesson (L47): the end-of-day process, hour by hour, and why the cut-off time matters so much.",
+  "concepts": [
+    "exception",
+    "late trade",
+    "cut-off",
+    "off-market price",
+    "day-one p&l",
+    "issue log"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {
+      "lesson": 40,
+      "why": "exceptions come from the morning validation checks"
+    },
+    {
+      "lesson": 16,
+      "why": "another quality or place explains a price gap"
+    },
+    {
+      "lesson": 45,
+      "why": "patterns by trader, as for amendments"
+    }
+  ]
+}

@@ -1019,7 +1019,52 @@
     1
    ],
    "words": 228
+  },
+  {
+   "number": 46,
+   "date": "2026-12-22",
+   "module": "M4 · Trade lifecycle and systems",
+   "title": "Late trades, off-market prices and other exceptions",
+   "minutes": 12,
+   "review": false,
+   "concepts": [
+    "exception",
+    "late trade",
+    "cut-off",
+    "off-market price",
+    "day-one p&l",
+    "issue log"
+   ],
+   "request_ids": [],
+   "links": [
+    40,
+    16,
+    45
+   ],
+   "words": 235
+  },
+  {
+   "number": 47,
+   "date": "2026-12-22",
+   "module": "M4 · Trade lifecycle and systems",
+   "title": "End of day: the timeline of a trading day",
+   "minutes": 11,
+   "review": false,
+   "concepts": [
+    "end-of-day process",
+    "batch",
+    "stale price",
+    "eod timeline"
+   ],
+   "request_ids": [],
+   "links": [
+    6,
+    46,
+    24,
+    13
+   ],
+   "words": 207
   }
  ],
- "latest": 45
+ "latest": 47
 }

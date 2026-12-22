@@ -1,0 +1,69 @@
+{
+  "number": 47,
+  "date": "2026-12-22",
+  "module": "M4 · Trade lifecycle and systems",
+  "title": "End of day: the timeline of a trading day",
+  "minutes": 11,
+  "story": "Thursday evening, week seven. It is your first evening shift. At 5:25 p.m. Dana is still typing. Sam looks at the clock: *\"This morning you repaired a late trade. Tonight you see where late trades are born. In five minutes we close the book. After that, every step waits for the step before it. One late step, and Robin has no risk report at 9.\"*",
+  "objective": "I can put the main steps of the end-of-day process in the right order and say what goes wrong if one step is late.",
+  "write": [
+    {
+      "heading": "1. End of day (EOD)",
+      "body": "The **end-of-day process** freezes the book, takes the official prices of the day and values every open trade. Its results are the base of the morning reports (→ L6)."
+    },
+    {
+      "heading": "2. The timeline (illustrative times)",
+      "body": "| Time | Step |\n|---|---|\n| 17:30 | **Cut-off**: last booking for today (→ L46) |\n| 19:30 | Official settlement prices (→ L24) |\n| 20:30 | Forward curves updated and checked (→ L13) |\n| 22:00 | **Batch**: the system values all trades |\n| 07:30 | Checks, then reports by 9:00 |"
+    },
+    {
+      "heading": "3. A chain",
+      "body": "Each step needs the one before.\n- Missing trade: wrong position.\n- Old curve (a **stale price**: not updated today): wrong P&L.\n- Batch failed: no report at all."
+    },
+    {
+      "heading": "4. Middle office checks",
+      "body": "- All trades of the day are booked.\n- Every curve has today's date.\n- A big price move is real, not a typing error.\n- The batch finished without errors.\nIf something is late: tell the report users **early**, with a new time."
+    }
+  ],
+  "check": [
+    {
+      "q": "Put in order: batch, cut-off, curves, settlement prices, reports.",
+      "a": "Cut-off, settlement prices, curves, batch, reports."
+    },
+    {
+      "q": "What is a stale price, and what does it damage?",
+      "a": "A price that was not updated today. It makes the valuation, and so the P&L, wrong."
+    },
+    {
+      "q": "The batch failed at night. What do you do first at 7:30?",
+      "a": "Tell the report users early that the reports will be late, with a new expected time, and ask the system support team to run the batch again."
+    }
+  ],
+  "read_more": "Times and steps vary from one company to another; the timeline here is only an example. One real reference: ICE sets the daily settlement price of Brent futures from the weighted average of trades in a two-minute period starting at 19:28 London time (source: ICE Brent Crude Futures contract specification, ice.com). A desk with teams in several time zones typically needs more than one cut-off, or one global cut-off that everybody respects. Gas and power markets have their own closing times, so the curves do not all arrive together. The way the batch turns prices into P&L is the subject of module 5.",
+  "next": "Next lesson (L48): Cargo NS-01 through its full life, from Chris's phone call to the cash in the bank.",
+  "concepts": [
+    "end-of-day process",
+    "batch",
+    "stale price",
+    "eod timeline"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {
+      "lesson": 6,
+      "why": "the morning reports use the end-of-day results"
+    },
+    {
+      "lesson": 46,
+      "why": "the cut-off creates late trades"
+    },
+    {
+      "lesson": 24,
+      "why": "official settlement prices"
+    },
+    {
+      "lesson": 13,
+      "why": "forward curves are updated every evening"
+    }
+  ]
+}
