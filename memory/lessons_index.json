@@ -996,7 +996,7 @@
     41,
     34
    ],
-   "words": 203
+   "words": 206
   },
   {
    "number": 45,
@@ -1064,7 +1064,29 @@
     13
    ],
    "words": 207
+  },
+  {
+   "number": 48,
+   "date": "2026-12-23",
+   "module": "M4 · Trade lifecycle and systems",
+   "title": "Cargo NS-01: the full life of a trade",
+   "minutes": 13,
+   "review": false,
+   "concepts": [
+    "full lifecycle example",
+    "linked trades",
+    "document trail"
+   ],
+   "request_ids": [],
+   "links": [
+    37,
+    40,
+    41,
+    26,
+    24
+   ],
+   "words": 247
   }
  ],
- "latest": 47
+ "latest": 48
 }

@@ -4,7 +4,7 @@
   "module": "M4 · Trade lifecycle and systems",
   "title": "Invoicing, settlement and payment netting",
   "minutes": 13,
-  "story": "Tuesday, week seven. Lee prints the NS-01 invoice and puts it on your desk next to the bill of lading. *\"Last step of the road. We send the invoice, the counterparty pays, the trade is closed. But look at this other file: we also owe this same company money on a swap. Do we pay them and wait for them to pay us? No. We net.\"*",
+  "story": "Tuesday, week seven. Lee prints the NS-01 invoice and puts it on your desk next to the bill of lading. *\"Last step of the road. We bought this cargo, so the seller sends the invoice, we check it, we pay, and the trade is closed. But look at this other file: this same company owes us money on a swap. Do we pay them and wait for them to pay us? No. We net.\"*",
   "objective": "I can explain how an invoice is built, what settlement means, and the difference between payment netting and position netting.",
   "write": [
     {
@@ -13,7 +13,7 @@
     },
     {
       "heading": "2. Settlement",
-      "body": "**Settlement** = the cash is paid on the due date. Back office checks that the right amount arrived. Then the trade is closed (→ L36). Late or wrong payment: an investigation, sometimes a dispute."
+      "body": "**Settlement** = the cash is paid on the due date. Back office checks that the right amount was paid or received. Then the trade is closed (→ L36). Late or wrong payment: an investigation, sometimes a dispute."
     },
     {
       "heading": "3. Payment netting",

@@ -1,0 +1,72 @@
+{
+  "number": 48,
+  "date": "2026-12-23",
+  "module": "M4 · Trade lifecycle and systems",
+  "title": "Cargo NS-01: the full life of a trade",
+  "minutes": 13,
+  "story": "Friday, week seven. Sam gives you an empty folder with one label: **NS-01**. *\"Four weeks ago this was a phone call between Chris and a seller. This morning we paid the seller. Put the whole life of the cargo in this folder, one document per step. If an auditor opens it in two years, they must understand everything without calling us.\"* Lee puts the first paper on your desk: the payment advice from the bank.",
+  "objective": "I can tell the full life of Cargo NS-01, name the document that proves each step, and check that the final numbers agree.",
+  "write": [
+    {
+      "heading": "1. Six steps, six proofs",
+      "body": "1. **Deal**: Chris buys 600,000 bbl ±5% at Dated Brent + 0.50. Proof: broker or trader message.\n2. **Capture**: trade ticket with its trade ID (→ L37).\n3. **Validation**: ticket = second source (→ L40).\n4. **Confirmation**: both companies agree in writing (→ L41).\n5. **Delivery**: 612,000 bbl loaded. Proof: bill of lading (→ L26).\n6. **Settlement**: the seller's invoice, then our payment."
+    },
+    {
+      "heading": "2. The final numbers (illustrative)",
+      "body": "Final price: 78.00 + 0.50 = **78.50 USD/bbl**.\nWe pay: 612,000 × 78.50 = **48,042,000 USD**.\nIf the system still shows 600,000 bbl, the value is wrong by 12,000 × 78.50 = **942,000 USD**."
+    },
+    {
+      "heading": "3. One cargo, several trades",
+      "body": "The futures hedge (→ L24) and the later sale of the oil are **linked trades**: each has its own trade ID and its own life. The purchase is closed when it is paid. The cargo's story ends only when **all** its linked trades are closed."
+    },
+    {
+      "heading": "4. Before closing",
+      "body": "A **document trail** = the proofs of every step, kept together. Check: same volume and price on the B/L, the system and the invoice; no open mismatch; payment made."
+    }
+  ],
+  "check": [
+    {
+      "q": "Which document proves the volume loaded, and what is that volume for NS-01?",
+      "a": "The bill of lading (B/L): 612,000 bbl (illustrative), not the 600,000 bbl traded."
+    },
+    {
+      "q": "The invoice says 612,000 bbl at 78.60 USD/bbl. Our price is 78.50. What is the difference in USD, and what do you do?",
+      "a": "0.10 × 612,000 = 61,200 USD too much (illustrative). Do not approve the payment: check the pricing days and the quotes, then back office contacts the seller in writing."
+    },
+    {
+      "q": "NS-01 is paid. Why is the story of the cargo perhaps not finished?",
+      "a": "Because its linked trades, the futures hedge and the sale of the oil, can still be open. Each one has its own life."
+    }
+  ],
+  "read_more": "In practice a cargo file typically holds more documents: a certificate of quantity, a certificate of quality, a certificate of origin and the ship's time sheet, which is used to calculate demurrage (L19). Many systems let users group linked trades under one cargo or deal reference, so that the purchase, the sale, the freight and the hedge can be seen together. This group view matters in module 5: looking at only one of these trades gives a wrong idea of the profit of the cargo. How long documents are kept depends on the law and on company policy. All numbers are illustrative; Northbridge is fictional.",
+  "next": "Next lesson (L49): review of week seven, from nominations to the full life of NS-01, before we open the big module: P&L.",
+  "concepts": [
+    "full lifecycle example",
+    "linked trades",
+    "document trail"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {
+      "lesson": 37,
+      "why": "the trade ticket and trade ID"
+    },
+    {
+      "lesson": 40,
+      "why": "validation against a second source"
+    },
+    {
+      "lesson": 41,
+      "why": "confirmation in writing"
+    },
+    {
+      "lesson": 26,
+      "why": "bill of lading, volume and final price of NS-01"
+    },
+    {
+      "lesson": 24,
+      "why": "the futures hedge is a linked trade"
+    }
+  ]
+}

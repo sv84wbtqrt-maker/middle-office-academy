@@ -424,3 +424,15 @@ department of TotalEnergies. Long-term course, 15 minutes of handwriting per day
 - Planted for later: NS-01 full lifecycle (L48, Friday week seven), P&L from the batch (M5), curve building and IPV (M6).
 - Words to copy: 207.
 - Learner feedback seen: L38 and L39 right/right (all rated lessons right/right; L4, L11, L13, L34 no feedback). W = 39, N = 45, target = 47: L46 and L47 prepared. No new question.
+
+## Lesson 48 · 2026-12-23 · Cargo NS-01: the full life of a trade
+- Module: M4 · Trade lifecycle and systems (last new topic before the review L49)
+- Taught: one proof per step (message, ticket, second source, confirmation, B/L, invoice and payment); final numbers 612,000 x 78.50 = 48,042,000 USD, 942,000 USD error if 600,000 bbl stays in the system (illustrative); linked trades (purchase, futures hedge, sale), each with its own trade ID; document trail and closing checks.
+- Links made: (→ L37), (→ L40), (→ L41), (→ L26) (older), (→ L24) (older).
+- Story: Friday week seven, Sam gives an empty folder labelled NS-01; the seller has been paid.
+- Planted for later: review (L49), P&L of the whole group of linked trades (M5), audit (L118).
+- Words to copy: 247.
+- Learner feedback seen: L40 right/right (all rated lessons right/right; L4, L11, L13, L34 no feedback). W = 40, N = 47, target = 48: only L48 prepared. No new question.
+
+## Note · 2026-12-23 · Correction of lesson 44 (still hidden)
+- L44 said that Northbridge sends the NS-01 invoice and is paid. Northbridge is the buyer of NS-01: the seller sends the invoice and Northbridge pays. Story and one line of section 2 corrected, lesson_044.json uploaded again. The numbers do not change.
