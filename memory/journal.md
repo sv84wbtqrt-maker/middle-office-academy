@@ -436,3 +436,37 @@ department of TotalEnergies. Long-term course, 15 minutes of handwriting per day
 
 ## Note · 2026-12-23 · Correction of lesson 44 (still hidden)
 - L44 said that Northbridge sends the NS-01 invoice and is paid. Northbridge is the buyer of NS-01: the seller sends the invoice and Northbridge pays. Story and one line of section 2 corrected, lesson_044.json uploaded again. The numbers do not change.
+
+
+## Lesson 49 · 2026-12-24 · Review: your seventh week, from nominations to a closed file
+- Module: M4 (review, no new concept; closes the module)
+- Taught: recap L43-L48 in six lines; mini case: 50,000 bbl swap sold at 77.00 vs market 77.60, deal Thursday 17:10, booked Friday 8:00, amended to 77.60 without reason: hides a day-one loss of 30,000 USD (illustrative); corrected back to 77.00 with the broker message.
+- Links made: (→ L43) to (→ L48).
+- Story: Friday evening week seven, one last ticket from Sam.
+- Planted for later: amendment after cut-off (L130).
+- Words to copy: 220.
+
+## Lesson 50 · 2026-12-24 · What P&L is: realised and unrealised
+- Module: M5 · P&L, the heart of the job (first lesson)
+- Taught: total = realised + unrealised; 100 Brent futures bought at 77.00, 60 sold at 78.50, settlement 76.00: +90,000 realised, −40,000 unrealised, total +50,000 USD (illustrative); two traps: hidden open losses, P&L is not cash.
+- Links made: (→ L1) (older), (→ L20) (older), (→ L24) (older).
+- Story: Monday week eight, Chris counts only what is finished.
+- Planted for later: company definition of realised; total must not jump at realisation (L59, L61).
+- Words to copy: 202.
+
+## Lesson 51 · 2026-12-24 · Mark-to-market: valuing an open position with today's curve
+- Module: M5
+- Taught: MtM formula for a purchase and a sale; TTF-Q1 month by month (curve 38/37/36, total +180,000 EUR, same as L20, illustrative); four checks: curve, month, unit and currency, date. Discounting mentioned in read_more only.
+- Links made: (→ L50), (→ L3) (older), (→ L13) (older), (→ L47).
+- Story: Tuesday week eight, Dana asks which price was used.
+- Planted for later: P&L explain on TTF-Q1 (L58), IPV (L86), discounting.
+- Words to copy: 179.
+
+## Lesson 52 · 2026-12-24 · Daily P&L step by step: Cargo NS-01 and its hedge
+- Module: M5
+- Taught: daily P&L = price move × signed volume; five steps; NS-01 cargo +734,400, futures −660,000, net +74,400 USD, explained by 12,000 bbl not hedged (14,400) and basis (60,000) (illustrative); fixed purchase price does not enter the daily P&L.
+- Links made: (→ L48), (→ L28) (older), (→ L33) (older).
+- Story: Wednesday week eight, NS-01 is paid, at sea, not sold yet; hedge still open.
+- Planted for later: P&L of swap and futures (L53), P&L explain (L57, L58), physical costs (L64), sale of NS-01.
+- Words to copy: 196.
+- Learner feedback seen: L41 to L44 right/right (all four written on 2026-12-23). W = 44, N = 48, target = 52: L49 to L52 prepared. No new question.

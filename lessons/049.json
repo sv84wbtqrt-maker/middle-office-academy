@@ -1,0 +1,74 @@
+{
+  "number": 49,
+  "date": "2026-12-24",
+  "module": "M4 · Trade lifecycle and systems",
+  "title": "Review: your seventh week, from nominations to a closed file",
+  "minutes": 11,
+  "story": "Friday evening, week seven. The NS-01 folder is on the shelf. Sam puts one last ticket on your desk: a small swap sold by Chris. *\"Six lessons, one ticket. No new words tonight. Tell me what is wrong, in which order you would check it, and what you would write in the log.\"*",
+  "objective": "I can explain what happens to a trade after confirmation, and find the problems in one ticket.",
+  "write": [
+    {
+      "heading": "1. Week seven in six lines",
+      "body": "- **Nomination**: tell the operator how much will flow, where and when (→ L43).\n- **Invoice**: actual volume × final price; then payment, sometimes netted (→ L44).\n- **Amendment**: every change needs a written reason (→ L45).\n- **Exceptions**: late trades, off-market prices; biggest effect first (→ L46).\n- **End of day**: cut-off, prices, curves, batch, reports (→ L47).\n- **Document trail**: one proof per step (→ L48)."
+    },
+    {
+      "heading": "2. Mini case (illustrative)",
+      "body": "Thursday 17:10: Chris **sells** a 50,000 bbl swap at 77.00 USD/bbl. The market is 77.60.\nFriday 8:00: the trade is booked.\nFriday 9:00: the price is amended to 77.60, with no reason given."
+    },
+    {
+      "heading": "3. What we find",
+      "body": "- Late trade: last night's position was wrong by 50,000 bbl.\n- Day-one P&L at 77.00: (77.00 − 77.60) × 50,000 = **−30,000 USD**.\n- After the amendment: **0**. The loss has disappeared.\n- The broker message says 77.00. So the amendment is wrong: go back to 77.00, ask why in writing, tell Sam."
+    }
+  ],
+  "check": [
+    {
+      "q": "In the mini case, why is the amendment more serious than the late booking?",
+      "a": "It makes a 30,000 USD loss disappear, without a reason, and the second source (the broker message) does not agree with it."
+    },
+    {
+      "q": "Which volume goes on an invoice, and which document proves it for a cargo?",
+      "a": "The actual volume. The bill of lading proves it."
+    },
+    {
+      "q": "Put in order: curves, reports, cut-off, batch, settlement prices.",
+      "a": "Cut-off, settlement prices, curves, batch, reports."
+    },
+    {
+      "q": "Chris sold at 77.00. If the market was 76.50, what was the day-one P&L?",
+      "a": "(77.00 − 76.50) × 50,000 = +25,000 USD (illustrative). A seller gains when the market is below the selling price."
+    }
+  ],
+  "read_more": "This review closes module 4. Notice how the case mixes three exceptions in one ticket: in real life they often come together, because a trade booked in a hurry also has more typing errors. Notice also what middle office does not do: it does not decide that Chris is dishonest. It collects facts (times, prices, messages), corrects the system with the second source, and reports to the right person. The next module, P&L, is the longest one so far: about three weeks. All numbers are illustrative; Northbridge is fictional.",
+  "next": "Next lesson (L50): a new module opens with the question everybody asks each morning: did we make money? Realised and unrealised P&L.",
+  "concepts": [
+    "review m4 week 7"
+  ],
+  "review": true,
+  "request_ids": [],
+  "links": [
+    {
+      "lesson": 43,
+      "why": "nominations and actual volumes"
+    },
+    {
+      "lesson": 44,
+      "why": "invoice, settlement and payment netting"
+    },
+    {
+      "lesson": 45,
+      "why": "amendments need a reason"
+    },
+    {
+      "lesson": 46,
+      "why": "late trades and off-market prices"
+    },
+    {
+      "lesson": 47,
+      "why": "end-of-day timeline"
+    },
+    {
+      "lesson": 48,
+      "why": "document trail of NS-01"
+    }
+  ]
+}

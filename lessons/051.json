@@ -1,0 +1,69 @@
+{
+  "number": 51,
+  "date": "2026-12-24",
+  "module": "M5 · P&L, the heart of the job",
+  "title": "Mark-to-market: valuing an open position with today's curve",
+  "minutes": 9,
+  "story": "Tuesday, week eight. Dana stops at your desk: *\"My quarter shows +180,000. But the curve has three months, and three different prices. Which one did you use?\"* Good question. Sam gives you a pencil: *\"The system does it in one second. Do it once by hand, month by month. After that, you will see an error before the system tells you.\"*",
+  "objective": "I can value an open position month by month with the forward curve, with the right sign for a purchase and a sale.",
+  "write": [
+    {
+      "heading": "1. Definition",
+      "body": "**Mark-to-market (MtM)** = the value of an open trade at today's market price (→ L3). It gives the unrealised P&L (→ L50)."
+    },
+    {
+      "heading": "2. The formula",
+      "body": "- We **bought**: (market price − contract price) × volume.\n- We **sold**: (contract price − market price) × volume."
+    },
+    {
+      "heading": "3. TTF-Q1, month by month (illustrative)",
+      "body": "Dana bought 1,000 MWh/day at 35 EUR/MWh. Each month uses its own point on the curve (→ L13).\n\n| Month | MWh | Curve | MtM (EUR) |\n|---|---|---|---|\n| Jan | 31,000 | 38 | +93,000 |\n| Feb | 28,000 | 37 | +56,000 |\n| Mar | 31,000 | 36 | +31,000 |\n| Q1 | 90,000 | 37 (average) | **+180,000** |"
+    },
+    {
+      "heading": "4. Middle office check",
+      "body": "Four questions:\n- Right **curve**? (TTF, not NBP)\n- Right **month**?\n- Right **unit and currency**?\n- Right **date**? An old curve is a stale price (→ L47)."
+    }
+  ],
+  "check": [
+    {
+      "q": "We sold 10,000 MWh at 36 EUR/MWh. The curve is at 37. What is the MtM?",
+      "a": "(36 − 37) × 10,000 = −10,000 EUR (illustrative). We sold and the price went up: a loss."
+    },
+    {
+      "q": "The March price falls from 36 to 34. What is the new MtM of March, and of Q1?",
+      "a": "March: (34 − 35) × 31,000 = −31,000 EUR. Q1: 93,000 + 56,000 − 31,000 = +118,000 EUR."
+    },
+    {
+      "q": "Name the four checks on a curve before you trust an MtM.",
+      "a": "Right curve, right month, right unit and currency, right date."
+    }
+  ],
+  "read_more": "Why do we value a whole quarter month by month if the total is the same? Because the total is the same only when the volume is spread evenly and nothing has been delivered. After January is delivered, only February and March are still open, and each has its own price. One detail for later: many systems also **discount** the MtM. A gain that will be paid in three months is worth a little less today, because money today can earn interest. For short periods the effect is small, but it explains small differences between your calculator and the system. Some markets have no visible price for far dates: then the curve is an estimate, and somebody independent must check it (module 6). All numbers are illustrative.",
+  "next": "Next lesson (L52): the daily P&L of Cargo NS-01, step by step, with the cargo and its hedge together.",
+  "concepts": [
+    "mtm formula buy and sell",
+    "month-by-month valuation",
+    "curve checks for mtm",
+    "discounting (first mention)"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {
+      "lesson": 50,
+      "why": "MtM gives the unrealised P&L"
+    },
+    {
+      "lesson": 3,
+      "why": "first meeting with mark-to-market"
+    },
+    {
+      "lesson": 13,
+      "why": "one curve point per delivery month"
+    },
+    {
+      "lesson": 47,
+      "why": "stale prices"
+    }
+  ]
+}

@@ -1086,7 +1086,92 @@
     24
    ],
    "words": 247
+  },
+  {
+   "number": 49,
+   "date": "2026-12-24",
+   "module": "M4 · Trade lifecycle and systems",
+   "title": "Review: your seventh week, from nominations to a closed file",
+   "minutes": 11,
+   "review": true,
+   "concepts": [
+    "review m4 week 7"
+   ],
+   "request_ids": [],
+   "links": [
+    43,
+    44,
+    45,
+    46,
+    47,
+    48
+   ],
+   "words": 220
+  },
+  {
+   "number": 50,
+   "date": "2026-12-24",
+   "module": "M5 · P&L, the heart of the job",
+   "title": "What P&L is: realised and unrealised",
+   "minutes": 11,
+   "review": false,
+   "concepts": [
+    "realised p&l",
+    "unrealised p&l",
+    "total p&l",
+    "p&l vs cash"
+   ],
+   "request_ids": [],
+   "links": [
+    1,
+    20,
+    24
+   ],
+   "words": 202
+  },
+  {
+   "number": 51,
+   "date": "2026-12-24",
+   "module": "M5 · P&L, the heart of the job",
+   "title": "Mark-to-market: valuing an open position with today's curve",
+   "minutes": 9,
+   "review": false,
+   "concepts": [
+    "mtm formula buy and sell",
+    "month-by-month valuation",
+    "curve checks for mtm",
+    "discounting (first mention)"
+   ],
+   "request_ids": [],
+   "links": [
+    50,
+    3,
+    13,
+    47
+   ],
+   "words": 179
+  },
+  {
+   "number": 52,
+   "date": "2026-12-24",
+   "module": "M5 · P&L, the heart of the job",
+   "title": "Daily P&L step by step: Cargo NS-01 and its hedge",
+   "minutes": 10,
+   "review": false,
+   "concepts": [
+    "daily p&l calculation",
+    "signed volume",
+    "net p&l of cargo and hedge",
+    "first p&l explanation"
+   ],
+   "request_ids": [],
+   "links": [
+    48,
+    28,
+    33
+   ],
+   "words": 196
   }
  ],
- "latest": 48
+ "latest": 52
 }

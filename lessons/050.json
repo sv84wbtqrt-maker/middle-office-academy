@@ -1,0 +1,65 @@
+{
+  "number": 50,
+  "date": "2026-12-24",
+  "module": "M5 · P&L, the heart of the job",
+  "title": "What P&L is: realised and unrealised",
+  "minutes": 11,
+  "story": "Monday, week eight. A new module starts. Chris walks past your desk, smiling: *\"I made 90,000 dollars on my futures.\"* Sam looks at the report: *\"You made 50,000. The rest of the position is losing.\"* Both are looking at the same trades. Sam turns to you: *\"Chris only counts what is finished. We count everything, every evening.\"*",
+  "objective": "I can explain realised and unrealised P&L and calculate both on a position that is partly closed.",
+  "write": [
+    {
+      "heading": "1. P&L",
+      "body": "**P&L** (profit and loss, → L1) = what we gained or lost on our trades.\n**Total P&L = realised P&L + unrealised P&L.**"
+    },
+    {
+      "heading": "2. Two parts",
+      "body": "- **Realised**: the result is final. The position is closed, or delivered at a fixed price. The market cannot change it.\n- **Unrealised**: the position is still open. The result changes every day with the market.\nExample: TTF-Q1, not delivered yet, shows +180,000 EUR (→ L20). It is unrealised."
+    },
+    {
+      "heading": "3. Example (illustrative)",
+      "body": "Chris buys 100 Brent futures (100,000 bbl) at 77.00 USD/bbl. Then Chris sells 60 of them at 78.50. Tonight's settlement price is 76.00.\n- Realised: (78.50 − 77.00) × 60,000 = **+90,000 USD**.\n- Unrealised: (76.00 − 77.00) × 40,000 = **−40,000 USD**.\n- Total: **+50,000 USD**."
+    },
+    {
+      "heading": "4. Two traps",
+      "body": "- Looking only at realised P&L hides open losses.\n- P&L is not cash. A cargo can be sold today and paid in 30 days. A future moves cash every day, even when the position is open (→ L24)."
+    }
+  ],
+  "check": [
+    {
+      "q": "What is the difference between realised and unrealised P&L?",
+      "a": "Realised P&L is final (closed, or delivered at a fixed price). Unrealised P&L is on an open position and still changes with the market."
+    },
+    {
+      "q": "Tomorrow the settlement price is 78.00. What are the realised, unrealised and total P&L?",
+      "a": "Realised: still +90,000. Unrealised: (78.00 − 77.00) × 40,000 = +40,000. Total: +130,000 USD (illustrative)."
+    },
+    {
+      "q": "Why does a trader sometimes prefer to talk about realised P&L only?",
+      "a": "Because it can look better: the losing positions are still open, so their loss is only in the unrealised part."
+    }
+  ],
+  "read_more": "The exact moment when P&L moves from unrealised to realised depends on the company's rules: typically at delivery, at the end of the pricing period, or at payment. So the first question to ask about a realised figure is: \"What is our definition?\" Moving from one part to the other must not change the total. If the total jumps on the day a trade is realised, something was wrong before, for example the volume or the curve. Closing the winners and keeping the losers open is a well-known human habit; behavioural finance calls it the disposition effect. All numbers are illustrative.",
+  "next": "Next lesson (L51): mark-to-market, or how to put tonight's price on a position that is still open.",
+  "concepts": [
+    "realised p&l",
+    "unrealised p&l",
+    "total p&l",
+    "p&l vs cash"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {
+      "lesson": 1,
+      "why": "first definition of P&L"
+    },
+    {
+      "lesson": 20,
+      "why": "TTF-Q1 gain, not yet realised"
+    },
+    {
+      "lesson": 24,
+      "why": "futures move cash every day"
+    }
+  ]
+}

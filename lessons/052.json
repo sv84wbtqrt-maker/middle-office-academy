@@ -1,0 +1,69 @@
+{
+  "number": 52,
+  "date": "2026-12-24",
+  "module": "M5 · P&L, the heart of the job",
+  "title": "Daily P&L step by step: Cargo NS-01 and its hedge",
+  "minutes": 10,
+  "story": "Wednesday, week eight, 8 a.m. The purchase of NS-01 is paid, but the oil is still at sea and nobody has bought it yet. The futures hedge is open too. Prices went up last night. Chris says: *\"Good day for the cargo!\"* Robin says: *\"Bad day for the futures!\"* Sam gives you a blank page: *\"Both are right. Now give me one number, and explain it in one sentence.\"*",
+  "objective": "I can calculate the daily P&L of a cargo and its hedge, and explain why the net result is not zero.",
+  "write": [
+    {
+      "heading": "1. Definition",
+      "body": "**Daily P&L** = value tonight − value last night. For a position with no new trade: **price move × signed volume** (+ if we own it, − if we sold it)."
+    },
+    {
+      "heading": "2. The steps",
+      "body": "1. List the open positions (→ L48: linked trades).\n2. Take last night's prices and tonight's prices.\n3. Calculate each line.\n4. Add the lines.\n5. Explain the total."
+    },
+    {
+      "heading": "3. NS-01 today (illustrative, USD/bbl)",
+      "body": "| Line | Volume (bbl) | Price move | P&L (USD) |\n|---|---|---|---|\n| Cargo | +612,000 | 77.00 to 78.20 = +1.20 | +734,400 |\n| Futures | −600,000 | 76.80 to 77.90 = +1.10 | −660,000 |\n| **Net** | +12,000 | | **+74,400** |"
+    },
+    {
+      "heading": "4. Why not zero?",
+      "body": "- Not hedged (→ L28): 12,000 × 1.20 = **14,400**.\n- Basis (→ L33): (1.20 − 1.10) × 600,000 = **60,000**.\n- Total: 74,400. Everything is explained."
+    },
+    {
+      "heading": "5. Remember",
+      "body": "The purchase price (78.50) is fixed. It does not change the daily P&L, only the total P&L."
+    }
+  ],
+  "check": [
+    {
+      "q": "Tomorrow the cargo price falls by 1.00 and the futures price falls by 1.00. What is the net daily P&L?",
+      "a": "Cargo: −612,000. Futures: +600,000. Net: −12,000 USD (illustrative). Only the 12,000 bbl not hedged are left, because the basis did not move."
+    },
+    {
+      "q": "We bought the cargo at 78.50 and it is worth 78.20 tonight. What is its total P&L?",
+      "a": "(78.20 − 78.50) × 612,000 = −183,600 USD (illustrative), for the cargo alone, without the hedge."
+    },
+    {
+      "q": "Why must the cargo and the futures be read together?",
+      "a": "Because the futures are the hedge. Alone, each line shows a large gain or loss; together they show the real result of the group."
+    }
+  ],
+  "read_more": "Explaining the total is called **P&L explain** or P&L attribution; it has its own lessons (L57 and L58). Today you did a first small one with two causes: the volume not hedged and the basis. In practice the daily P&L of a cargo has more lines: freight, insurance, port costs, demurrage, and the cost of the money used to pay the seller. New trades of the day are added on a separate line, because their first result compares the deal price with the market, not last night with tonight (day-one P&L, L46). A quick test before sending any report: does the sign make sense? Prices up, we own oil: the cargo line must be positive. All numbers are illustrative.",
+  "next": "Next lesson (L53): the P&L of a swap and of a futures position: same market move, different cash.",
+  "concepts": [
+    "daily p&l calculation",
+    "signed volume",
+    "net p&l of cargo and hedge",
+    "first p&l explanation"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {
+      "lesson": 48,
+      "why": "linked trades of NS-01"
+    },
+    {
+      "lesson": 28,
+      "why": "the 12,000 bbl not hedged"
+    },
+    {
+      "lesson": 33,
+      "why": "basis risk"
+    }
+  ]
+}
