@@ -1171,7 +1171,28 @@
     33
    ],
    "words": 196
+  },
+  {
+   "number": 53,
+   "date": "2026-12-26",
+   "module": "M5 · P&L, the heart of the job",
+   "title": "P&L of a swap and of a futures position: same result, different cash",
+   "minutes": 12,
+   "review": false,
+   "concepts": [
+    "p&l of a futures position",
+    "p&l of a swap",
+    "priced and unpriced part of a swap",
+    "p&l versus cash timing"
+   ],
+   "request_ids": [],
+   "links": [
+    24,
+    25,
+    50
+   ],
+   "words": 237
   }
  ],
- "latest": 52
+ "latest": 53
 }

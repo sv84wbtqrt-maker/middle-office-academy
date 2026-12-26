@@ -1,0 +1,65 @@
+{
+  "number": 53,
+  "date": "2026-12-26",
+  "module": "M5 · P&L, the heart of the job",
+  "title": "P&L of a swap and of a futures position: same result, different cash",
+  "minutes": 12,
+  "story": "Thursday, week eight. Robin puts two small trades on your desk: *\"Two hedges, same size, same price, same day. Lee says money moved on the first one, and nothing moved on the second. So did only one of them make a P&L?\"* You remember Monday: P&L is not cash. Sam nods: *\"Good. Now prove it with numbers, then tell me what happens when the swap starts to price.\"*",
+  "objective": "I can calculate the P&L of a futures position and of a swap, and separate the P&L from the cash.",
+  "write": [
+    {
+      "heading": "1. Same formula",
+      "body": "We sold both at 78.00 USD/bbl, 100,000 bbl each.\nP&L when we sold = **(sold price − market price) × volume**.\n- Future: market price = tonight's settlement price (→ L24).\n- Swap: market price = the **expected average** of the pricing period (→ L25)."
+    },
+    {
+      "heading": "2. Two days (example)",
+      "body": "The swap prices next month. Both market prices move together.\n\n| Day | Market | Daily P&L, each trade | Cash, future |\n|---|---|---|---|\n| 1 | 77.00 | +100,000 | +100,000 |\n| 2 | 78.50 | −150,000 | −150,000 |\n| Total | | **−50,000** | −50,000 |\n\nCash on the swap: **0** until the end. Same P&L, different cash (→ L50)."
+    },
+    {
+      "heading": "3. When the swap starts to price (example)",
+      "body": "10 days of 20 are published: average 77.00. The curve for the other 10 days is 76.00.\n- **Priced part** (fixed): (78 − 77) × 50,000 = +50,000.\n- **Unpriced part** (still open): (78 − 76) × 50,000 = +100,000.\n- Total: **+150,000 USD**.\n\nEach day, a small part of the swap stops moving with the market."
+    },
+    {
+      "heading": "4. Middle office check",
+      "body": "- Future: daily P&L = variation margin. Never count it twice.\n- Swap: right index, right days, right number of days already priced."
+    }
+  ],
+  "check": [
+    {
+      "q": "The swap and the future have the same P&L. Why is the cash different?",
+      "a": "The future pays or receives variation margin every day. The swap (not cleared) is paid once, after the end of the pricing period."
+    },
+    {
+      "q": "In section 3, the curve for the last 10 days rises from 76.00 to 79.00. What is the new total P&L?",
+      "a": "Priced part: still +50,000. Unpriced part: (78 − 79) × 50,000 = −50,000. Total: 0 USD (illustrative)."
+    },
+    {
+      "q": "15 days of 20 are priced. How many barrels of the swap still move with the market?",
+      "a": "5 days of 20 = one quarter: 25,000 bbl."
+    }
+  ],
+  "read_more": "In real life, the two P&L lines are rarely identical. The future follows one contract on an exchange; the swap follows the average of a published price, so the two can move differently: this is basis (L33). Systems also often discount the swap, because its cash comes later (L51). Is the priced part of a swap \"realised\"? It depends on the company's definition: some call it realised as soon as it is priced, others only when it is paid. Ask before you compare two reports. The cash difference matters too: a company can have a good hedge and still need a lot of cash for margin calls, because the gain on the physical cargo is paid later. Some swaps are cleared; then they have daily margin, like futures. All numbers are illustrative.",
+  "next": "Next lesson (L54): the P&L of Chris's put option: why it can lose value on a day when the price does not move.",
+  "concepts": [
+    "p&l of a futures position",
+    "p&l of a swap",
+    "priced and unpriced part of a swap",
+    "p&l versus cash timing"
+  ],
+  "review": false,
+  "request_ids": [],
+  "links": [
+    {
+      "lesson": 24,
+      "why": "settlement price and variation margin"
+    },
+    {
+      "lesson": 25,
+      "why": "fixed against floating average"
+    },
+    {
+      "lesson": 50,
+      "why": "P&L is not cash"
+    }
+  ]
+}

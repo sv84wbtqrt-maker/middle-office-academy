@@ -1,5 +1,5 @@
 {
- "current_module": "M5 P&L (started L50); L49 closed M4; L50 to L52 done; next L53 (P&L of a swap and a futures position), L54 option P&L, L55 FX, L56 review",
+ "current_module": "M5 P&L (started L50); L49 closed M4; L50 to L53 done; next L54 (option P&L, Chris's put), L55 FX, L56 review",
  "handled_requests": [
   "q20261221013835"
  ],
@@ -18,7 +18,8 @@
   "Structured deals": "L32: Asian option, tolling (spark spread options), storage (contango), swing (take-or-pay); to reuse in module 8 valuation",
   "Chris book": "L34: four lines (NS-01 +612,000, futures −600,000, new cargo +100,000, put delta −35,000 bbl); net Month 1 +12,000, Month 2 +65,000; gross 1,347,000 bbl (illustrative); reuse for position reports and limits (M6); L45: Chris's swap booked Monday, amended Tuesday, cancelled and rebooked Wednesday (amendments report); example amendment 78.00 -> 77.50 on 100,000 bbl = 50,000 USD P&L (illustrative); L46: the L45 swap is closed (written reason, new confirmation); off-market example 40,000 bbl bought at 79.50 vs market 78.00 = -60,000 USD day-one (illustrative); L49 mini case: 50,000 bbl swap sold at 77.00, booked late, amended to 77.60 without reason, hides -30,000 USD, corrected back to 77.00 (illustrative); reuse in L130; L50: 100 Brent futures bought at 77.00, 60 sold at 78.50, 40 still open, settlement 76.00: realised +90,000, unrealised -40,000 (illustrative)",
   "Sam": "head of middle office, mentor",
-  "End of day": "L47: illustrative timeline 17:30 cut-off, 19:30 settlement prices, 20:30 curves, 22:00 batch, 07:30 checks, reports by 9:00; reuse in M5 (daily P&L) and M6 (curve building)"
+  "End of day": "L47: illustrative timeline 17:30 cut-off, 19:30 settlement prices, 20:30 curves, 22:00 batch, 07:30 checks, reports by 9:00; reuse in M5 (daily P&L) and M6 (curve building)",
+  "Robin two hedges": "L53: 100 Brent futures and a 100,000 bbl swap, both sold at 78.00; market 77.00 then 78.50 = P&L -50,000 each; swap half priced (77.00) with curve 76.00 = +50,000 priced, +100,000 unpriced (illustrative)"
  },
- "pace_notes": "All rated lessons right/right (L1-L3, L5-L10, L12, L14-L33, L35-L44). Keep 170 to 260 words to copy. Reserve is 7 lessons ahead since 2026-12-21: the learner does several lessons a day (4 on 2026-12-23). Next L53 (M5), review L56. The Sheet reader shows only the first 40 rows of Progress: export the Sheet as xlsx (download_file_content) to read all rows."
+ "pace_notes": "All rated lessons right/right (L1-L3, L5-L10, L12, L14-L33, L35-L44). Keep 170 to 260 words to copy. Reserve is 7 lessons ahead since 2026-12-21: the learner does several lessons a day (4 on 2026-12-23). L45 written without feedback on 2026-12-25. Next L54 (M5), review L56. The Sheet reader shows only the first 40 rows of Progress: export the Sheet as xlsx (download_file_content) to read all rows."
 }

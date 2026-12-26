@@ -470,3 +470,12 @@ department of TotalEnergies. Long-term course, 15 minutes of handwriting per day
 - Planted for later: P&L of swap and futures (L53), P&L explain (L57, L58), physical costs (L64), sale of NS-01.
 - Words to copy: 196.
 - Learner feedback seen: L41 to L44 right/right (all four written on 2026-12-23). W = 44, N = 48, target = 52: L49 to L52 prepared. No new question.
+
+## Lesson 53 · 2026-12-26 · P&L of a swap and of a futures position: same result, different cash
+- Module: M5
+- Taught: same P&L formula for a future and a swap, both sold at 78.00 on 100,000 bbl; two days (77.00, 78.50) = −50,000 USD each, cash every day on the future and 0 on the swap; priced and unpriced parts of a swap (10 days of 20: +50,000 and +100,000) (all illustrative); futures P&L = variation margin, never counted twice.
+- Links made: (→ L24) (older), (→ L25) (older), (→ L50).
+- Story: Thursday week eight, Robin's two small hedges; Lee sees cash on one only.
+- Planted for later: option P&L and time decay on Chris's put (L54), exposure that shrinks as a swap prices (M6), liquidity risk of margin calls.
+- Words to copy: 237.
+- Learner feedback seen: L45 written on 2026-12-25 without feedback. W = 45, N = 52, target = 53: only L53 prepared. No new question.
